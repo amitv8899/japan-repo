@@ -341,3 +341,9 @@ tags: [japan, todo, check]
 - [ ] **Confirm the Nozomi 9 tickets (res. 48196) were collected Sat evening** — if not, collect Sun by ~08:40 at Kyoto Stn (machines from ~04:30; physical Mastercard ending 8918 + 4-digit ID); leave Good Nature ~08:15
 - [ ] **Hiroshima Peace Memorial Museum hours/closing day and Mercure Tokyu Stay check-in time still unverified** (search returned only links) — check hpmmuseum.jp; bags can be dropped at the hotel from ~11:30 if the room isn't ready
 - [ ] **Also on arrival at Hiroshima Stn (~11:02): collect the Dec 1 Sakura 750 tickets (res. 42442)** — same card + ID
+
+## 🆕 Added 2026-11-29 (daily brief)
+- [ ] **TODAY Nov 29: collect Nov 29 tickets at Kyoto Stn by ~08:55** (res. 48196, Nozomi 9 09:25, car 4 14-D/E) and **Dec 1 tickets at Hiroshima Stn on arrival** (res. 42442) — physical Mastercard ending 8918 + 4-digit ID
+- [ ] **Peace Memorial Museum hours conflict** (ANA: Nov close 18:00, Dec 17:00; Japan Guide: Nov 19:00, Dec 18:00; Japan Guide says advance reservation needed for first hour and last 90 min) — verify at hpmmuseum.jp / 082-241-4004; sunset ~17:01 (unverified) so go early afternoon
+- [ ] **Hiroshima Dreamination starts Dec 4**, not running tonight/tomorrow — remove from Hiroshima expectations
+- [ ] **Mon Nov 30 Miyajima:** ferry/JR timetable and Arimoto check-in time unverified; forecast sunny ~14/4°C (meteoblue, 1 source)
