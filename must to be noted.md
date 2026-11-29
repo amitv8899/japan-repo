@@ -353,3 +353,11 @@ tags: [japan, todo, check]
 - [ ] **Mon Nov 30 Miyajima forecast unverified** (searches returned only links; last known sunny ~14/4°C, 1 source) — check tenki.jp/Yahoo at 07:00
 - [ ] **Miyajima Ropeway (miyajima-ropeway.info): 9:00-16:00, final return departure 16:30; ¥2,000 round trip / ¥1,100 one way; no maintenance listed for late Nov** (pages don't state a seasonal hours change; suspended in strong wind) — go up early; Arimoto check-in time and Itsukushima Shrine hours/fee still unverified
 - [ ] **Luggage Miyajima → Osaka for Tue Dec 1:** if you want bags forwarded, ask Arimoto front desk on arrival Mon (cutoff/price unverified); ferry + JR local to Hiroshima Stn ~11:45 for the 12:33 Sakura 750
+
+## 🆕 Added 2026-11-30 (daily brief, Miyajima)
+- [ ] **Today at Arimoto check-in:** ask if dinner/breakfast is included (+ dinner time), luggage forwarding to Miyako City Osaka (cutoff/price unverified), walk/shuttle time to pier and first ferry for Dec 1 (leave ~10:00)
+- [ ] **Confirm the Dec 1 Sakura 750 tickets (res. 42442) were collected at Hiroshima Stn on Nov 29** — if not, be at Hiroshima Stn by ~11:45 tomorrow (Mastercard 8918 + 4-digit ID)
+- [ ] **Nov 30 tide (Windfinder model, unverified):** high 13:52 (3.1 m), low 19:57 (1.5 m) → torii floats ~12:30-15:30; shrine closes 17:30 today, 17:00 from Dec 1 (itsukushimajinja.jp)
+- [ ] **Ferry fare conflict ¥180 vs ¥200 and ¥100 visitor-tax collection unresolved** (JR ferry pages disagree) — carry coins / IC card
+- [ ] **Dec 5 Shin-Osaka → Odawara, Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (due within 8 days)
+
