@@ -348,3 +348,8 @@ tags: [japan, todo, check]
 - [ ] **Hiroshima Dreamination starts Dec 4**, not running tonight/tomorrow — remove from Hiroshima expectations
 - [ ] **Mon Nov 30 Miyajima:** ferry/JR timetable and Arimoto check-in time unverified; forecast sunny ~14/4°C (meteoblue, 1 source)
 - [ ] **Dec 1 train from Miyajimaguchi to Hiroshima:** exact JR departure times not found (ferry is every 15 min, ride ~25 min). Plan the 10:25 or 10:40 ferry so you reach Hiroshima by ~11:15 at the latest; confirm train times on Jorudan/Navitime
+
+## 🌙 Added 2026-11-29 (evening prep for Mon Nov 30)
+- [ ] **Mon Nov 30 Miyajima forecast unverified** (searches returned only links; last known sunny ~14/4°C, 1 source) — check tenki.jp/Yahoo at 07:00
+- [ ] **Miyajima Ropeway (miyajima-ropeway.info): 9:00-16:00, final return departure 16:30; ¥2,000 round trip / ¥1,100 one way; no maintenance listed for late Nov** (pages don't state a seasonal hours change; suspended in strong wind) — go up early; Arimoto check-in time and Itsukushima Shrine hours/fee still unverified
+- [ ] **Luggage Miyajima → Osaka for Tue Dec 1:** if you want bags forwarded, ask Arimoto front desk on arrival Mon (cutoff/price unverified); ferry + JR local to Hiroshima Stn ~11:45 for the 12:33 Sakura 750
