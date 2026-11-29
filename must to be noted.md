@@ -347,3 +347,4 @@ tags: [japan, todo, check]
 - [ ] **Peace Memorial Museum hours conflict** (ANA: Nov close 18:00, Dec 17:00; Japan Guide: Nov 19:00, Dec 18:00; Japan Guide says advance reservation needed for first hour and last 90 min) — verify at hpmmuseum.jp / 082-241-4004; sunset ~17:01 (unverified) so go early afternoon
 - [ ] **Hiroshima Dreamination starts Dec 4**, not running tonight/tomorrow — remove from Hiroshima expectations
 - [ ] **Mon Nov 30 Miyajima:** ferry/JR timetable and Arimoto check-in time unverified; forecast sunny ~14/4°C (meteoblue, 1 source)
+- [ ] **Dec 1 train from Miyajimaguchi to Hiroshima:** exact JR departure times not found (ferry is every 15 min, ride ~25 min). Plan the 10:25 or 10:40 ferry so you reach Hiroshima by ~11:15 at the latest; confirm train times on Jorudan/Navitime
