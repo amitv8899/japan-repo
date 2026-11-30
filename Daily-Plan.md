@@ -40,7 +40,7 @@ Back-links: [[Japan Trip|🗾 Itinerary]] · [[Transport]] · [[Hotels]]
 | 2026-12-02 | Wed | Osaka |  | | Miyako City |
 | 2026-12-03 | Thu | Osaka |  | Dinner: Dojima Yakiniku Restaurant | Miyako City |
 | 2026-12-04 | Fri | Osaka |  | | Miyako City |
-| 2026-12-05 | Sat | Hakone | 🚆 move | | nol hakone myojindai |
+| 2026-12-05 | Sat | Hakone | 🚆 move | ~09:00 leave Miyako City → Shin-Osaka by ~09:45 → 10:18 Hikari 646 (car 12, 13-A/B) → 12:38 Odawara → lunch → Hakone Tozan to the hotel (check-in from 15:00, dinner included) | nol hakone myojindai |
 | 2026-12-06 | Sun | Hakone | | | nol hakone myojindai |
 | 2026-12-07 | Mon | Hakone |  | | nol hakone myojindai |
 | 2026-12-08 | Tue | Tokyo (Departure) | 🚗/🚆 move | Arrive from Hakone; Hibiya/Marunouchi illuminations; dinner Rare Tendon Ginza | THE BLOSSOM HIBIYA |
