@@ -373,3 +373,8 @@ tags: [japan, todo, check]
 - [ ] **Dec 5 Hikari 646 — boarding method:** the screen says "Scan QR-Ticket or pick up ticket" and offers "Designate IC Card". Screenshot the QR ticket for offline use; decide whether to register an IC card (rules unverified) → [[Legs/07-Osaka-to-Hakone]]
 - [ ] **Dec 5 seats 13-A / 13-B are on the side away from Mt Fuji** (Fuji is on the E side going east, around 11:30-11:45 near Shizuoka); change the seats in smartEX only if you want the view (change rules unverified)
 - [ ] **Dec 5 plan after Odawara 12:38:** check-in at nol hakone myojindai is from 15:00 — plan lunch in Odawara and the Hakone Tozan ride (nearest station to the hotel still unconfirmed; ask the hotel) → [[Daily-Plan]]
+
+## 🆕 Added 2026-12-01 (daily brief)
+- [ ] **Dec 2 Osaka plan was empty — I drafted one in Daily-Plan.md** (Osaka Castle → Kuromon → Shinsekai → Dotonbori); castle hours/fees unverified, check before going
+- [ ] **Osaka illuminations:** Midosuji runs ~17:00-22:00 (japantravel, 2026 dates "not yet confirmed"); Hikari-Renaissance Nakanoshima is mid/late Dec — not yet on. Verify at hikari-kyoen.com
+- [ ] **Tue Dec 1 forecast (meteoblue, 1 source):** partly cloudy, ~18/9°C, 0% rain, fog early; Wed Dec 2 ~18/11°C. Sunset ~16:48
