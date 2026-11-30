@@ -17,6 +17,8 @@ tags: [japan, hiroshima, locations]
 - [ ] Hiroshima Castle (rebuilt)
 - [ ] Shukkeien Garden — autumn color
 - [ ] Hondori shopping street
+- [ ] Orizuru Tower (rooftop view of A-Bomb Dome/Peace Park, next to Dome) — hours unverified
+- [ ] Hiroshima Peace Memorial Museum: ¥200, hours conflict (Nov close 18:00 or 19:00; Dec 17:00 or 18:00) — check hpmmuseum.jp, 082-241-4004
 
 ## My Picks
 > [!note] Fill in your own choices here

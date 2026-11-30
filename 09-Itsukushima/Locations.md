@@ -17,6 +17,8 @@ tags: [japan, itsukushima, locations]
 - [ ] Mt Misen — ropeway + hike to summit, monkeys + views
 - [ ] Daisho-in temple — atmospheric, spinning sutra wheels
 - [ ] Five-storied pagoda + Senjokaku hall
+- [ ] Hokoku Shrine / Senjokaku hall — 8:30-16:30, ¥100 (itsukushimajinja.jp, checked 2026-11-30)
+- [ ] Itsukushima Treasure Hall — 8:00-17:00, ¥300 (combined shrine+hall ticket ¥500)
 
 ## My Picks
 > [!note] Fill in your own choices here

@@ -335,3 +335,36 @@ tags: [japan, todo, check]
 - [ ] **Verified today (japan-guide / gltjp):** Ginkaku-ji 08:30-17:00 (Mar-Nov), ¥1,000, no closing days — with sunset 16:46 and Eikando reception ending 16:00, Ginkaku-ji is realistic only if you leave Eikando by ~16:15 (else skip); Nanzen-ji 08:40-17:00, last admission 20 min before close, Hojo ¥600, Sanmon ¥600 (gltjp, Apr 2026); Byodoin garden 08:45-17:30, Phoenix Hall tours 09:30-16:10 ¥300, no closing days
 - [ ] **Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked; Dec 3 Dojima Yakiniku has no time/reservation** — all fall within 10 days
 
+
+## 🌙 Added 2026-11-28 (evening prep for Sun Nov 29)
+- [ ] **Sun Nov 29 Hiroshima forecast unverified** (searches returned only links; last known Kyoto 11/3°C sunny intervals) — check tenki.jp/Yahoo at 07:00; Hiroshima is usually a few degrees warmer, dress in layers
+- [ ] **Confirm the Nozomi 9 tickets (res. 48196) were collected Sat evening** — if not, collect Sun by ~08:40 at Kyoto Stn (machines from ~04:30; physical Mastercard ending 8918 + 4-digit ID); leave Good Nature ~08:15
+- [ ] **Hiroshima Peace Memorial Museum hours/closing day and Mercure Tokyu Stay check-in time still unverified** (search returned only links) — check hpmmuseum.jp; bags can be dropped at the hotel from ~11:30 if the room isn't ready
+- [ ] **Also on arrival at Hiroshima Stn (~11:02): collect the Dec 1 Sakura 750 tickets (res. 42442)** — same card + ID
+
+## 🆕 Added 2026-11-29 (daily brief)
+- [ ] **TODAY Nov 29: collect Nov 29 tickets at Kyoto Stn by ~08:55** (res. 48196, Nozomi 9 09:25, car 4 14-D/E) and **Dec 1 tickets at Hiroshima Stn on arrival** (res. 42442) — physical Mastercard ending 8918 + 4-digit ID
+- [ ] **Peace Memorial Museum hours conflict** (ANA: Nov close 18:00, Dec 17:00; Japan Guide: Nov 19:00, Dec 18:00; Japan Guide says advance reservation needed for first hour and last 90 min) — verify at hpmmuseum.jp / 082-241-4004; sunset ~17:01 (unverified) so go early afternoon
+- [ ] **Hiroshima Dreamination starts Dec 4**, not running tonight/tomorrow — remove from Hiroshima expectations
+- [ ] **Mon Nov 30 Miyajima:** ferry/JR timetable and Arimoto check-in time unverified; forecast sunny ~14/4°C (meteoblue, 1 source)
+- [ ] **Dec 1 train from Miyajimaguchi to Hiroshima:** exact JR departure times not found (ferry is every 15 min, ride ~25 min). Plan the 10:25 or 10:40 ferry so you reach Hiroshima by ~11:15 at the latest; confirm train times on Jorudan/Navitime
+
+## 🌙 Added 2026-11-29 (evening prep for Mon Nov 30)
+- [ ] **Mon Nov 30 Miyajima forecast unverified** (searches returned only links; last known sunny ~14/4°C, 1 source) — check tenki.jp/Yahoo at 07:00
+- [ ] **Miyajima Ropeway (miyajima-ropeway.info): 9:00-16:00, final return departure 16:30; ¥2,000 round trip / ¥1,100 one way; no maintenance listed for late Nov** (pages don't state a seasonal hours change; suspended in strong wind) — go up early; Arimoto check-in time and Itsukushima Shrine hours/fee still unverified
+- [ ] **Luggage Miyajima → Osaka for Tue Dec 1:** if you want bags forwarded, ask Arimoto front desk on arrival Mon (cutoff/price unverified); ferry + JR local to Hiroshima Stn ~11:45 for the 12:33 Sakura 750
+
+## 🆕 Added 2026-11-30 (daily brief, Miyajima)
+- [ ] **Today at Arimoto check-in:** ask if dinner/breakfast is included (+ dinner time), luggage forwarding to Miyako City Osaka (cutoff/price unverified), walk/shuttle time to pier and first ferry for Dec 1 (leave ~10:00)
+- [ ] **Confirm the Dec 1 Sakura 750 tickets (res. 42442) were collected at Hiroshima Stn on Nov 29** — if not, be at Hiroshima Stn by ~11:45 tomorrow (Mastercard 8918 + 4-digit ID)
+- [ ] **Nov 30 tide (Windfinder model, unverified):** high 13:52 (3.1 m), low 19:57 (1.5 m) → torii floats ~12:30-15:30; shrine closes 17:30 today, 17:00 from Dec 1 (itsukushimajinja.jp)
+- [ ] **Ferry fare conflict ¥180 vs ¥200 and ¥100 visitor-tax collection unresolved** (JR ferry pages disagree) — carry coins / IC card
+- [ ] **Dec 5 Shin-Osaka → Odawara, Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (due within 8 days)
+
+
+## 🌙 Added 2026-11-30 (evening prep for Tue Dec 1)
+- [ ] **Tue Dec 1 forecast unverified** (searches returned only links; Dec climatology Hiroshima/Osaka ~13/4°C) — check tenki.jp/Yahoo at 07:00; shrine closes 17:00 from Dec 1
+- [ ] **Dec 1 timetable still unverified:** JR San-yo Miyajimaguchi → Hiroshima departures (check Jorudan/Navitime at the hotel tonight); leave Arimoto ~10:00, ferry 10:25/10:40, be at Hiroshima Stn by ~11:15-11:45; checkout 10:00
+- [ ] **Dec 1 tickets (res. 42442):** if not collected Nov 29, collect at Hiroshima Stn tomorrow before 12:33 (Mastercard 8918 + 4-digit ID)
+- [ ] **Miyako City Osaka check-in 15:00 (per Legs note)** — arrive 13:59, bag drop first; no luggage-storage policy confirmed; **Wed Dec 2 Osaka day has no plan** (only Dec 3 Dojima Yakiniku, no time/booking) — decide tonight/tomorrow
+- [ ] **Dec 5 Shin-Osaka → Odawara still unbooked; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week

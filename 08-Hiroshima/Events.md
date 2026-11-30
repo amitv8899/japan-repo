@@ -15,6 +15,7 @@ tags: [japan, hiroshima, events]
 - [ ] Hiroshima Dreamination illumination usually mid-Nov–early Jan — check
 - [ ] Oyster season underway
 - [ ] Museum can be busy — go early
+- [ ] Hiroshima Dreamination 2026: starts Fri Dec 4 (17:30-22:30, Peace Blvd) — NOT running Nov 29/30, you will be in Osaka
 
 ## My Picks
 > [!note] Fill in your own choices here
