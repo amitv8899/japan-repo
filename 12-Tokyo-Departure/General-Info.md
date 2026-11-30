@@ -13,7 +13,7 @@ tags: [japan, tokyo, general]
 
 ## Suggestions
 - [x] Hotel: THE BLOSSOM HIBIYA, Shinbashi 1-1-13 — booked Dec 8–12; keep bags in the room until leaving on Dec 12
-- [ ] From Hakone: Hakone Tozan to Odawara + Shinkansen/Romancecar to Tokyo (~1.5h)
+- [ ] From Hakone: Hakone Tozan to Odawara + Kodama 808 (11:14 → Tokyo 11:48, booked), then a short JR ride to Shinbashi
 - [ ] To airport: Narita Terminal 1 (EY801, Dec 12, 17:35) — N'EX from Tokyo Station (estimate 75–90 min door to door), leave hotel ~12:45 to be at the airport by 14:35; allow buffer
 - [ ] Weigh/repack bags; ship overflow via takuhaibin or airport luggage service
 - [ ] Spend remaining IC-card balance or keep the card for next trip

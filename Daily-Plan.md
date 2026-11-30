@@ -43,7 +43,7 @@ Back-links: [[Japan Trip|🗾 Itinerary]] · [[Transport]] · [[Hotels]]
 | 2026-12-05 | Sat | Hakone | 🚆 move | ~09:00 leave Miyako City → Shin-Osaka by ~09:45 → 10:18 Hikari 646 (car 12, 13-A/B) → 12:38 Odawara → lunch → Hakone Tozan to the hotel (check-in from 15:00, dinner included) | nol hakone myojindai |
 | 2026-12-06 | Sun | Hakone | | | nol hakone myojindai |
 | 2026-12-07 | Mon | Hakone |  | | nol hakone myojindai |
-| 2026-12-08 | Tue | Tokyo (Departure) | 🚗/🚆 move | Arrive from Hakone; Hibiya/Marunouchi illuminations; dinner Rare Tendon Ginza | THE BLOSSOM HIBIYA |
+| 2026-12-08 | Tue | Tokyo (Departure) | 🚗/🚆 move | ~09:30-10:00 leave nol hakone → Hakone Tozan to Odawara by ~10:45 → 11:14 Kodama 808 (car 14, 13-D/E) → 11:48 Tokyo → Shinbashi, bags to the hotel (check-in 15:00); Hibiya/Marunouchi illuminations; dinner Rare Tendon Ginza | THE BLOSSOM HIBIYA |
 | 2026-12-09 | Wed | Tokyo (Departure) |  | teamLab Borderless, Azabudai (OPTIONAL — only if we like Biovortex Kyoto; no booking reminder) → Yoroniku Azabudai → Roppongi illuminations | THE BLOSSOM HIBIYA |
 | 2026-12-10 | Thu | Tokyo (Departure) |  | Yanaka → Akihabara → Skytree sunset (Ueno Park/Tokyo National Museum/Ameyoko moved to Wed Nov 11; free time or DisneySea option) | THE BLOSSOM HIBIYA |
 | 2026-12-11 | Fri | Tokyo (Departure) |  | Tsukiji breakfast → Tokyo Stn/Marunouchi/Palace East Gardens → Ginza gifts + depachika → evening Nakameguro/Meguro River lights; pack tonight | THE BLOSSOM HIBIYA |
