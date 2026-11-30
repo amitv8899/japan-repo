@@ -361,3 +361,10 @@ tags: [japan, todo, check]
 - [ ] **Ferry fare conflict ¥180 vs ¥200 and ¥100 visitor-tax collection unresolved** (JR ferry pages disagree) — carry coins / IC card
 - [ ] **Dec 5 Shin-Osaka → Odawara, Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (due within 8 days)
 
+
+## 🌙 Added 2026-11-30 (evening prep for Tue Dec 1)
+- [ ] **Tue Dec 1 forecast unverified** (searches returned only links; Dec climatology Hiroshima/Osaka ~13/4°C) — check tenki.jp/Yahoo at 07:00; shrine closes 17:00 from Dec 1
+- [ ] **Dec 1 timetable still unverified:** JR San-yo Miyajimaguchi → Hiroshima departures (check Jorudan/Navitime at the hotel tonight); leave Arimoto ~10:00, ferry 10:25/10:40, be at Hiroshima Stn by ~11:15-11:45; checkout 10:00
+- [ ] **Dec 1 tickets (res. 42442):** if not collected Nov 29, collect at Hiroshima Stn tomorrow before 12:33 (Mastercard 8918 + 4-digit ID)
+- [ ] **Miyako City Osaka check-in 15:00 (per Legs note)** — arrive 13:59, bag drop first; no luggage-storage policy confirmed; **Wed Dec 2 Osaka day has no plan** (only Dec 3 Dojima Yakiniku, no time/booking) — decide tonight/tomorrow
+- [ ] **Dec 5 Shin-Osaka → Odawara still unbooked; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week
