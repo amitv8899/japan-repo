@@ -40,7 +40,7 @@ tags: [japan, todo, check]
 - [x] Kyoto → Hiroshima, Sun Nov 29 — booked (Nozomi 9, 09:25 → 11:02; res. 48196) → [[Legs/04-Kyoto-to-Hiroshima]]
 - [x] ~~BOOK Hiroshima → Shin-Osaka, Tue Dec 1~~ — booked Nov 20: Sakura 750, 12:33 → 13:59, car 8 seats 10-C/D → [[Legs/06-Itsukushima-to-Osaka]]
 - [ ] **Receive the Dec 1 paper tickets at Hiroshima Station** on arrival Nov 29 (or Dec 1 by 12:33 at the latest) — physical Mastercard ending 8918 + 4-digit ID; be there ~11:45 → [[Legs/06-Itsukushima-to-Osaka]]
-- [ ] **BOOK Shin-Osaka → Odawara, Sat Dec 5** — Hikari/Kodama only (Nozomi does not stop at Odawara); Tokaido Shinkansen is JR Central, so book on SmartEX or EX app (needs a free membership), likely not the JR-West e5489 site used for Dec 1 — verify which site accepts a foreign card; sales open since Nov 5; Hakone Tozan to the ryokan needs no seat → [[Legs/07-Osaka-to-Hakone]] Gmail check Nov 20: no confirmation email, still unbooked.
+- [x] ~~BOOK Shin-Osaka → Odawara, Sat Dec 5~~ — booked Nov 30 on smartEX: Hikari 646, 10:18 → 12:38, car 12 seats 13-A/13-B, ¥25,300 for 2 → [[Legs/07-Osaka-to-Hakone]]
 - [ ] **BOOK Odakyu Romancecar Hakone-Yumoto → Shinjuku, Tue Dec 8** — e-Romancecar; sales open since Nov 8 → [[Legs/08-Hakone-to-Tokyo]] Gmail check Nov 20: no confirmation email, still unbooked.
 - [x] ~~Receive the paper tickets, Mon Nov 23 at Kanazawa Station~~ — collected Sat Nov 21 11:57 (Hakutaka 553 + Thunder-Bird 20); keep the paper tickets safe, a change is allowed only once
 - [ ] **Receive the paper tickets for Sun Nov 29 at Kyoto Station** during the Kyoto stay (Nov 23-28, not the morning of the trip) before the 09:25 departure — physical Mastercard ending 8918 + the 4-digit ID number (same hint). Be there ~08:55
@@ -333,7 +333,7 @@ tags: [japan, todo, check]
 - [ ] **Luggage forwarding Kyoto → Hiroshima is probably too late for Sun Nov 29 arrival** (next-day delivery not confirmed, unverified). Safer: carry one bag on the Nozomi, or ask the front desk tonight to forward the big bag straight to Miyajima Grand Hotel Arimoto for Mon Nov 30
 - [ ] **Hakone ryokan free-cancel deadline (Nov 27) has passed** — if you wanted to cancel/change, check the booking terms now; otherwise tick the older Hakone lines
 - [ ] **Verified today (japan-guide / gltjp):** Ginkaku-ji 08:30-17:00 (Mar-Nov), ¥1,000, no closing days — with sunset 16:46 and Eikando reception ending 16:00, Ginkaku-ji is realistic only if you leave Eikando by ~16:15 (else skip); Nanzen-ji 08:40-17:00, last admission 20 min before close, Hojo ¥600, Sanmon ¥600 (gltjp, Apr 2026); Byodoin garden 08:45-17:30, Phoenix Hall tours 09:30-16:10 ¥300, no closing days
-- [ ] **Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked; Dec 3 Dojima Yakiniku has no time/reservation** — all fall within 10 days
+- [ ] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked); Dec 3 Dojima Yakiniku has no time/reservation** — all fall within 10 days
 
 
 ## 🌙 Added 2026-11-28 (evening prep for Sun Nov 29)
@@ -359,7 +359,7 @@ tags: [japan, todo, check]
 - [ ] **Confirm the Dec 1 Sakura 750 tickets (res. 42442) were collected at Hiroshima Stn on Nov 29** — if not, be at Hiroshima Stn by ~11:45 tomorrow (Mastercard 8918 + 4-digit ID)
 - [ ] **Nov 30 tide (Windfinder model, unverified):** high 13:52 (3.1 m), low 19:57 (1.5 m) → torii floats ~12:30-15:30; shrine closes 17:30 today, 17:00 from Dec 1 (itsukushimajinja.jp)
 - [ ] **Ferry fare conflict ¥180 vs ¥200 and ¥100 visitor-tax collection unresolved** (JR ferry pages disagree) — carry coins / IC card
-- [ ] **Dec 5 Shin-Osaka → Odawara, Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (due within 8 days)
+- [ ] **Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (Dec 5 Hikari is booked) (due within 8 days)
 
 
 ## 🌙 Added 2026-11-30 (evening prep for Tue Dec 1)
@@ -367,4 +367,9 @@ tags: [japan, todo, check]
 - [ ] **Dec 1 timetable still unverified:** JR San-yo Miyajimaguchi → Hiroshima departures (check Jorudan/Navitime at the hotel tonight); leave Arimoto ~10:00, ferry 10:25/10:40, be at Hiroshima Stn by ~11:15-11:45; checkout 10:00
 - [ ] **Dec 1 tickets (res. 42442):** if not collected Nov 29, collect at Hiroshima Stn tomorrow before 12:33 (Mastercard 8918 + 4-digit ID)
 - [ ] **Miyako City Osaka check-in 15:00 (per Legs note)** — arrive 13:59, bag drop first; no luggage-storage policy confirmed; **Wed Dec 2 Osaka day has no plan** (only Dec 3 Dojima Yakiniku, no time/booking) — decide tonight/tomorrow
-- [ ] **Dec 5 Shin-Osaka → Odawara still unbooked; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week
+- [ ] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked)** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week
+
+## 🆕 Added 2026-11-30 (Dec 5 Hikari booked)
+- [ ] **Dec 5 Hikari 646 — boarding method:** the screen says "Scan QR-Ticket or pick up ticket" and offers "Designate IC Card". Screenshot the QR ticket for offline use; decide whether to register an IC card (rules unverified) → [[Legs/07-Osaka-to-Hakone]]
+- [ ] **Dec 5 seats 13-A / 13-B are on the side away from Mt Fuji** (Fuji is on the E side going east, around 11:30-11:45 near Shizuoka); change the seats in smartEX only if you want the view (change rules unverified)
+- [ ] **Dec 5 plan after Odawara 12:38:** check-in at nol hakone myojindai is from 15:00 — plan lunch in Odawara and the Hakone Tozan ride (nearest station to the hotel still unconfirmed; ask the hotel) → [[Daily-Plan]]
