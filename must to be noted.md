@@ -378,3 +378,10 @@ tags: [japan, todo, check]
 - [ ] **Dec 2 Osaka plan was empty — I drafted one in Daily-Plan.md** (Osaka Castle → Kuromon → Shinsekai → Dotonbori); castle hours/fees unverified, check before going
 - [ ] **Osaka illuminations:** Midosuji runs ~17:00-22:00 (japantravel, 2026 dates "not yet confirmed"); Hikari-Renaissance Nakanoshima is mid/late Dec — not yet on. Verify at hikari-kyoen.com
 - [ ] **Tue Dec 1 forecast (meteoblue, 1 source):** partly cloudy, ~18/9°C, 0% rain, fog early; Wed Dec 2 ~18/11°C. Sunset ~16:48
+
+## 🌙 Added 2026-12-01 (evening prep for Wed Dec 2)
+- [ ] **Wed Dec 2 forecast unverified** (searches returned only links; earlier meteoblue note: ~18/11°C) — check tenki.jp/Yahoo at 07:00
+- [ ] **Nishinomaru Garden Nov–Feb hours 09:00-16:30 (last entry 16:00), closed Mondays, ¥200 (japan-guide says ¥300)** (osaka-info) — fine for Wed; go in the morning. Keep: castle keep 09:00-18:00 (last entry 17:30), ¥1,200 (japan-guide; official site not checked), e-ticket advised for queues
+- [ ] **Kuromon hours vary by shop (typically 08:00-18:00)** — go before ~14:00 for the full choice; Daruma (Shinsekai) hours/cash-only unverified
+- [ ] **Midosuji Illumination runs Nov 3-Dec 31, ~17:00-01:00** (Osaka City press release); Light Renaissance Nakanoshima Dec 11-25 — not on during your stay
+- [ ] **Thu Dec 3 Dojima Yakiniku still has no time/booking** — book tomorrow (within 48 h)
