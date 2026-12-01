@@ -24,6 +24,7 @@ tags: [japan, osaka, food]
 - [ ] Wagyu Idaten — wagyu
 - [ ] Matcha d'or 587 — matcha
 - [ ] Tokito
+- [ ] Kushikatsu Daruma Tsutenkaku branch — Mon-Fri 11:00-22:30, Sat/Sun/hol 10:30-22:30, cards OK, Ebisuhigashi 1-6-8 (gurunavi)
 
 ## My Picks
 > [!note] Fill in your own choices here

@@ -385,3 +385,10 @@ tags: [japan, todo, check]
 - [ ] **Kuromon hours vary by shop (typically 08:00-18:00)** — go before ~14:00 for the full choice; Daruma (Shinsekai) hours/cash-only unverified
 - [ ] **Midosuji Illumination runs Nov 3-Dec 31, ~17:00-01:00** (Osaka City press release); Light Renaissance Nakanoshima Dec 11-25 — not on during your stay
 - [ ] **Thu Dec 3 Dojima Yakiniku still has no time/booking** — book tomorrow (within 48 h)
+
+## 🆕 Added 2026-12-02 (daily brief)
+- [ ] **Wed Dec 2 Osaka forecast still unverified** (searches returned only links; earlier meteoblue note ~18/11°C) — check tenki.jp/Yahoo at 07:00
+- [ ] **Verified today (explore.osaka):** castle keep 09:00-18:00 (last entry 17:30) ¥1,200; Nishinomaru 09:00-16:30 ¥200 closed Mon; Tsutenkaku 09:00-21:45 ¥1,500; Daruma Tsutenkaku 11:00-22:30 cards OK. Kuromon: shop hours vary (~08:00-18:00), card acceptance varies — carry cash
+- [ ] **Thu Dec 3 Dojima Yakiniku has no time/booking — book TODAY** (dinner is tomorrow); Dec 3 daytime plan drafted in Daily-Plan.md
+- [ ] **Dec 5 Hikari 646 is in 3 days; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app; also ask Miyako City front desk TODAY/tomorrow about forwarding the big bag to Hakone (takkyubin, 1-2 days; cutoff/price unverified)
+- [ ] **Osaka Castle Illuminage (Nov 1-Feb 14, Nishinomaru) is on tonight** — hours/ticket price unverified; decide vs. Dotonbori/Midosuji

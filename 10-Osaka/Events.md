@@ -17,6 +17,10 @@ tags: [japan, osaka, events]
 - [ ] USJ holiday season begins — book ahead if going
 - [ ] Midosuji illumination (Yodoyobashi–Shinsaibashi, ~1.9 km, 17:00-22:00 per japantravel; Dec dates unconfirmed — check hikari-kyoen.com/core/midosuji/)
 - [ ] Osaka Hikari-Renaissance, Nakanoshima — mid/late Dec only, not yet on Dec 1-4 (free; hikari-kyoen.com)
+- [ ] Osaka Castle Illuminage (Nishinomaru Garden special venue, Nov 1-Feb 14, ~3.5M lights; hours/price unverified — weathernews.jp/illumi/area/osaka)
+- [ ] Namba Hikari Tabi, Namba Parks (Nov 13-Feb 14; hours unverified)
+- [ ] Grand Wish Christmas, Grand Front Osaka (Nov 4-Dec 25) + Umeda Sky Building Christmas (Nov 13-Dec 25)
+- [ ] Abeno Harukas sky illumination (Nov 2-Feb 28) — hours unverified
 
 ## My Picks
 > [!note] Fill in your own choices here
