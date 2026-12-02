@@ -392,3 +392,9 @@ tags: [japan, todo, check]
 - [ ] **Thu Dec 3 Dojima Yakiniku has no time/booking — book TODAY** (dinner is tomorrow); Dec 3 daytime plan drafted in Daily-Plan.md
 - [ ] **Dec 5 Hikari 646 is in 3 days; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app; also ask Miyako City front desk TODAY/tomorrow about forwarding the big bag to Hakone (takkyubin, 1-2 days; cutoff/price unverified)
 - [ ] **Osaka Castle Illuminage (Nov 1-Feb 14, Nishinomaru) is on tonight** — hours/ticket price unverified; decide vs. Dotonbori/Midosuji
+
+## 🌙 Added 2026-12-02 (evening prep for Thu Dec 3)
+- [ ] **Thu Dec 3 Osaka forecast unverified** (meteoblue page has no Dec data; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
+- [ ] **Dojima Yakiniku Ryoriten — book tonight:** TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15, closed Wednesdays → Thu OK; Dojimahama 2-1-13 Nippodojima bldg 1F). Online availability for Dec 3 not confirmed; phone not found
+- [ ] **Umeda Sky Building observatory 09:30-22:30, ¥2,000** (osaka-info; last entry unverified, tel 06-6440-3855; skybldg.co.jp) — best at dusk/evening for the Christmas lights
+- [ ] **Fri Dec 4 is empty in Daily-Plan and Sat Dec 5 is the Hakone move (Hikari 646 10:18 Shin-Osaka)** — decide Dec 4 plan; forward big bag to Hakone by Dec 4 at the latest (Miyako City front desk, takkyubin)
