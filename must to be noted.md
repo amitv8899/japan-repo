@@ -398,3 +398,11 @@ tags: [japan, todo, check]
 - [ ] **Dojima Yakiniku Ryoriten — book tonight:** TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15, closed Wednesdays → Thu OK; Dojimahama 2-1-13 Nippodojima bldg 1F). Online availability for Dec 3 not confirmed; phone not found
 - [ ] **Umeda Sky Building observatory 09:30-22:30, ¥2,000** (osaka-info; last entry unverified, tel 06-6440-3855; skybldg.co.jp) — best at dusk/evening for the Christmas lights
 - [ ] **Fri Dec 4 is empty in Daily-Plan and Sat Dec 5 is the Hakone move (Hikari 646 10:18 Shin-Osaka)** — decide Dec 4 plan; forward big bag to Hakone by Dec 4 at the latest (Miyako City front desk, takkyubin)
+
+## 🆕 Added 2026-12-03 (daily brief)
+- [ ] **TODAY Dec 3: Dojima Yakiniku still has no time/booking** — TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15); could not load availability. Backup: Takimi Koji (Umeda Sky) or Daruma
+- [ ] **Dec 4 (tomorrow): The Blossom Hibiya free-cancellation ends** (Hotels.md) — keep or cancel today/tomorrow
+- [ ] **Dec 4 plan was empty — drafted in Daily-Plan.md.** Forward the big bag to Hakone at the Miyako City front desk by tomorrow morning (Dec 5 move; cutoff/price unverified)
+- [ ] **Dec 8 Romancecar still unbooked** (Dec 5 Hikari booked) — book via Odakyu/SmartEX
+- [ ] **Thu Dec 3 forecast still unverified** (Met Office fetch was blocked; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
+- [ ] **Umeda Sky observatory verified (explore.osaka): 09:30-22:30, last entry 22:00, ¥2,000;** rooftop can close in heavy rain. Dec 10: online check-in for Dec 12 flights

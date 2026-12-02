@@ -21,6 +21,7 @@ tags: [japan, osaka, events]
 - [ ] Namba Hikari Tabi, Namba Parks (Nov 13-Feb 14; hours unverified)
 - [ ] Grand Wish Christmas, Grand Front Osaka (Nov 4-Dec 25) + Umeda Sky Building Christmas (Nov 13-Dec 25)
 - [ ] Abeno Harukas sky illumination (Nov 2-Feb 28) — hours unverified
+- [ ] Umeda Sky Building Christmas illumination (1F Wonder Square + Takimi Koji, ~12:00-23:00, year/dates per gltjp article unverified for 2026); observatory 09:30-22:30, last entry 22:00, ¥2,000 (explore.osaka)
 
 ## My Picks
 > [!note] Fill in your own choices here
