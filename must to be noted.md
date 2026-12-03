@@ -282,7 +282,7 @@ tags: [japan, todo, check]
 - [ ] **Today forecast Kyoto (3 sources, differ):** tenki.jp 11/4°C, rain 40% Arashiyama (50% city, "rain then clear"); meteoblue 11/4°C, 4 h sun, W wind; Met Office 11/3°C sunny intervals. Cold + possible early showers: umbrella, layers. Thu Nov 26: 14/3-6°C, 20% rain
 - [ ] **Arashiyama foliage = peak (tenki.jp as of Nov 24)** and today is peak-season crowded: go to the bamboo grove first (~08:30)
 - [ ] **Tenryu-ji 8:30-17:00 (last entry 16:50), garden ¥500, +¥300 buildings, Dharma Hall ¥500 only on weekends/holidays** — verified on tenryuji.com; Okochi Sanso 9:00-17:00 ¥1,000
-- [ ] **Hakone ryokan (nol hakone myojindai) free cancel ends Nov 27 — in 2 days:** confirm you're keeping it; also Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar are still unbooked
+- [x] **Hakone ryokan (nol hakone myojindai) free cancel ends Nov 27 — in 2 days:** confirm you're keeping it; also Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar are still unbooked — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 - [ ] **Sun Nov 29 paper tickets (Nozomi 9 res. 48196) — collect at Kyoto Station before Sun**; and forward large bags to Hiroshima/Mercure Tokyu Stay by Fri Nov 27/Sat Nov 28 if you want to travel light (ask the front desk, unverified)
 
 
@@ -294,7 +294,7 @@ tags: [japan, todo, check]
 - [ ] **Sat Nov 28 / Fri Nov 27 reminder:** Hakone ryokan free cancel ends Fri Nov 27; Sun Nov 29 Kyoto Station ticket pickup still open above
 
 ## 🆕 Added 2026-11-26 (daily brief)
-- [ ] **TOMORROW Fri Nov 27: Hakone ryokan (nol hakone myojindai) free cancellation ends** — decide today/tonight whether to keep it; Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked
+- [x] **TOMORROW Fri Nov 27: Hakone ryokan (nol hakone myojindai) free cancellation ends** — decide today/tonight whether to keep it; Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 - [ ] **Fri Nov 27 11:00 MAIKOYA tea ceremony** — no confirmation found; check the booking email tonight for address, people, price, kimono return time
 - [ ] **Luggage forwarding to Hiroshima (Mercure Tokyu Stay)** — ask the Good Nature front desk today or tomorrow (cutoff and price unverified); Sun Nov 29 08:55 Kyoto Stn tickets (res. 48196) still to collect
 - [ ] **Today Thu Nov 26 Kyoto forecast:** Met Office sunny 14/6°C, rain <5%; earlier meteoblue note 13/3°C. Tofuku-ji 2026 foliage status unverified (no live source). Tofuku-ji: Tsutenkyo/Kaisando ¥1,000 (8:30-16:30, reception ends 16:00) + Hojo garden ¥600 (opens 9:00), no combined ticket (kyoto.travel, todolist-japan)
@@ -309,7 +309,7 @@ tags: [japan, todo, check]
 - [ ] Kiyomizu-dera daytime hours/last entry and the Nov night-opening (¥500) plus Kodai-ji (¥800) are from secondary sources only — confirm on kiyomizudera.or.jp before the 15:15 slot
 
 ## 🆕 Added 2026-11-27 (daily brief)
-- [ ] **TODAY Fri Nov 27 — Hakone ryokan (nol hakone myojindai) free cancellation ends** — keep-or-cancel decision; exact cut-off time not in vault (check booking email). Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked
+- [x] **TODAY Fri Nov 27 — Hakone ryokan (nol hakone myojindai) free cancellation ends** — keep-or-cancel decision; exact cut-off time not in vault (check booking email). Dec 5 Shin-Osaka → Odawara and Dec 8 Romancecar still unbooked — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 - [ ] **TODAY: MAIKOYA kimono must be back by 18:00** (mai-ko.com) — Kodai-ji 17:00 + Gion 18:00 in the plan clash; suggested: Kodai-ji ~16:45, return kimono ~17:45, Hanamikoji after in own clothes. Address: 100 Rokurocho, Matsubara-dori Yamatooji Higashi iru, Higashiyama-ku; ~90 min incl. dressing; booked time = start of dressing; price still unknown
 - [ ] **Kyoto forecast Fri Nov 27 (Met Office, 1 source): sunny, light showers by early evening, 19/13°C; Sat 19/8°C cloudy→sunny** — conflicts with earlier 14/6°C note; check live
 - [ ] **Luggage forwarding to Hiroshima** — ask Good Nature front desk today (Sun Nov 29 move); cutoff/price unverified
@@ -333,7 +333,7 @@ tags: [japan, todo, check]
 - [ ] **Luggage forwarding Kyoto → Hiroshima is probably too late for Sun Nov 29 arrival** (next-day delivery not confirmed, unverified). Safer: carry one bag on the Nozomi, or ask the front desk tonight to forward the big bag straight to Miyajima Grand Hotel Arimoto for Mon Nov 30
 - [ ] **Hakone ryokan free-cancel deadline (Nov 27) has passed** — if you wanted to cancel/change, check the booking terms now; otherwise tick the older Hakone lines
 - [ ] **Verified today (japan-guide / gltjp):** Ginkaku-ji 08:30-17:00 (Mar-Nov), ¥1,000, no closing days — with sunset 16:46 and Eikando reception ending 16:00, Ginkaku-ji is realistic only if you leave Eikando by ~16:15 (else skip); Nanzen-ji 08:40-17:00, last admission 20 min before close, Hojo ¥600, Sanmon ¥600 (gltjp, Apr 2026); Byodoin garden 08:45-17:30, Phoenix Hall tours 09:30-16:10 ¥300, no closing days
-- [ ] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked); Dec 3 Dojima Yakiniku has no time/reservation** — all fall within 10 days
+- [x] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked); Dec 3 Dojima Yakiniku has no time/reservation** — all fall within 10 days — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 
 
 ## 🌙 Added 2026-11-28 (evening prep for Sun Nov 29)
@@ -359,7 +359,7 @@ tags: [japan, todo, check]
 - [ ] **Confirm the Dec 1 Sakura 750 tickets (res. 42442) were collected at Hiroshima Stn on Nov 29** — if not, be at Hiroshima Stn by ~11:45 tomorrow (Mastercard 8918 + 4-digit ID)
 - [ ] **Nov 30 tide (Windfinder model, unverified):** high 13:52 (3.1 m), low 19:57 (1.5 m) → torii floats ~12:30-15:30; shrine closes 17:30 today, 17:00 from Dec 1 (itsukushimajinja.jp)
 - [ ] **Ferry fare conflict ¥180 vs ¥200 and ¥100 visitor-tax collection unresolved** (JR ferry pages disagree) — carry coins / IC card
-- [ ] **Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (Dec 5 Hikari is booked) (due within 8 days)
+- [x] **Dec 8 Romancecar, Dec 3 Dojima Yakiniku time** — still unbooked (Dec 5 Hikari is booked) (due within 8 days) — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 
 
 ## 🌙 Added 2026-11-30 (evening prep for Tue Dec 1)
@@ -390,7 +390,7 @@ tags: [japan, todo, check]
 - [ ] **Wed Dec 2 Osaka forecast still unverified** (searches returned only links; earlier meteoblue note ~18/11°C) — check tenki.jp/Yahoo at 07:00
 - [ ] **Verified today (explore.osaka):** castle keep 09:00-18:00 (last entry 17:30) ¥1,200; Nishinomaru 09:00-16:30 ¥200 closed Mon; Tsutenkaku 09:00-21:45 ¥1,500; Daruma Tsutenkaku 11:00-22:30 cards OK. Kuromon: shop hours vary (~08:00-18:00), card acceptance varies — carry cash
 - [x] **Thu Dec 3 Dojima Yakiniku has no time/booking — book TODAY** (dinner is tomorrow); Dec 3 daytime plan drafted in Daily-Plan.md — closed: Dec 3 has passed
-- [ ] **Dec 5 Hikari 646 is in 3 days; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app; also ask Miyako City front desk TODAY/tomorrow about forwarding the big bag to Hakone (takkyubin, 1-2 days; cutoff/price unverified)
+- [x] **Dec 5 Hikari 646 is in 3 days; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app; also ask Miyako City front desk TODAY/tomorrow about forwarding the big bag to Hakone (takkyubin, 1-2 days; cutoff/price unverified) — closed 2026-12-04: Dec 8 is booked (Kodama 808); other parts are past-dated or carried in the Dec 4 items
 - [ ] **Osaka Castle Illuminage (Nov 1-Feb 14, Nishinomaru) is on tonight** — hours/ticket price unverified; decide vs. Dotonbori/Midosuji
 
 ## 🌙 Added 2026-12-02 (evening prep for Thu Dec 3)
