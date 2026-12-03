@@ -406,3 +406,9 @@ tags: [japan, todo, check]
 - [ ] **Dec 8 Romancecar still unbooked** (Dec 5 Hikari booked) — book via Odakyu/SmartEX
 - [ ] **Thu Dec 3 forecast still unverified** (Met Office fetch was blocked; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
 - [ ] **Umeda Sky observatory verified (explore.osaka): 09:30-22:30, last entry 22:00, ¥2,000;** rooftop can close in heavy rain. Dec 10: online check-in for Dec 12 flights
+
+## 🌙 Added 2026-12-03 (evening prep for Fri Dec 4)
+- [ ] **Fri Dec 4 — Welcome Suica expiry:** if the cards are Welcome Suica bought Nov 7, the 28 days end about Dec 4. Check the date on the card; spend the balance, and get a new card (regular ICOCA/Suica or other) for Dec 5-12
+- [ ] **Fri Dec 4 — send the big bag to Hakone in the morning:** ask the Miyako City desk whether it will arrive Sat Dec 5; if not guaranteed, carry it on the Hikari. Hotel: nol hakone myojindai, Miyagino 1488, +81 460-87-2034, booking 6067698129
+- [x] Fri Dec 4 forecast (Met Office, checked Dec 3): sunny, 13/8°C, rain <5%
+- [ ] **Namba Hikari Tabi:** Nov 13-Feb 14, 17:00-24:00, free, some facilities differ (haveagood-holiday; Namba Parks' own hours not confirmed)
