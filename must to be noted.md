@@ -41,7 +41,7 @@ tags: [japan, todo, check]
 - [x] ~~BOOK Hiroshima → Shin-Osaka, Tue Dec 1~~ — booked Nov 20: Sakura 750, 12:33 → 13:59, car 8 seats 10-C/D → [[Legs/06-Itsukushima-to-Osaka]]
 - [ ] **Receive the Dec 1 paper tickets at Hiroshima Station** on arrival Nov 29 (or Dec 1 by 12:33 at the latest) — physical Mastercard ending 8918 + 4-digit ID; be there ~11:45 → [[Legs/06-Itsukushima-to-Osaka]]
 - [x] ~~BOOK Shin-Osaka → Odawara, Sat Dec 5~~ — booked Nov 30 on smartEX: Hikari 646, 10:18 → 12:38, car 12 seats 13-A/13-B, ¥25,300 for 2 → [[Legs/07-Osaka-to-Hakone]]
-- [ ] **BOOK Odakyu Romancecar Hakone-Yumoto → Shinjuku, Tue Dec 8** — e-Romancecar; sales open since Nov 8 → [[Legs/08-Hakone-to-Tokyo]] Gmail check Nov 20: no confirmation email, still unbooked.
+- [x] **BOOK Odakyu Romancecar Hakone-Yumoto → Shinjuku, Tue Dec 8** — e-Romancecar; sales open since Nov 8 → [[Legs/08-Hakone-to-Tokyo]] Gmail check Nov 20: no confirmation email, still unbooked. — resolved: Kodama 808 booked (res. 2002), see 2026-12-04
 - [x] ~~Receive the paper tickets, Mon Nov 23 at Kanazawa Station~~ — collected Sat Nov 21 11:57 (Hakutaka 553 + Thunder-Bird 20); keep the paper tickets safe, a change is allowed only once
 - [ ] **Receive the paper tickets for Sun Nov 29 at Kyoto Station** during the Kyoto stay (Nov 23-28, not the morning of the trip) before the 09:25 departure — physical Mastercard ending 8918 + the 4-digit ID number (same hint). Be there ~08:55
 - [ ] **Nov 23 departure is earlier than planned** (11:05, not ~12:00) — gifts/gold leaf and lunch before 10:30 are tight: take an ekiben for the train, and forward big bags to Good Nature if needed
@@ -104,7 +104,7 @@ tags: [japan, todo, check]
 - [ ] Wed Nov 11: confirm Tokyo National Museum needs a timed ticket (Wanderlog said book ahead) and which Ameyoko shops close Wed; museum is closed Tue, so Ueno must stay Wed (Dec 10 Ueno day removed as duplicate)
 - [ ] Tokyo National Museum (planned Dec 10) — Wanderlog says closed Tue; confirm
 - [ ] **Confirm which temple Amit meant** ("far, with the cats") — guess Gotokuji (Setagaya); planned for Tue Nov 10 with Shimokitazawa. Thu Nov 12 is the last Tokyo day (Nikko tickets, glasses, Levi's, Goku ramen, 20:00 Maguro Mart) — add anything missing
-- [ ] Dojima Yakiniku, Osaka (Dec 3 dinner) — no time or reservation set
+- [x] Dojima Yakiniku, Osaka (Dec 3 dinner) — no time or reservation set — closed: Dec 3 has passed
 - [ ] Wanderlog "book ahead": Uobei Shibuya, Shodai, Starbucks Reserve Roastery Tokyo, Tokyo DisneySea (if going)
 - [ ] Tokyo winter/autumn illumination dates (Meguro River, Marunouchi, Roppongi) — not confirmed for 2026
 - [ ] **Meiji Jingu Gaien ginkgo avenue (Icho Namiki), planned Dec 8-12** — a source describes peak as "mid-Nov to early Dec, late Nov often best, timing shifts yearly." Your visit sits at the tail end of that window — real chance it's past peak or bare by then. No better slot currently available (Nov 7-13 stay is confirmed too early), so just a risk to go in aware of, check closer to the date
@@ -366,8 +366,8 @@ tags: [japan, todo, check]
 - [ ] **Tue Dec 1 forecast unverified** (searches returned only links; Dec climatology Hiroshima/Osaka ~13/4°C) — check tenki.jp/Yahoo at 07:00; shrine closes 17:00 from Dec 1
 - [ ] **Dec 1 timetable still unverified:** JR San-yo Miyajimaguchi → Hiroshima departures (check Jorudan/Navitime at the hotel tonight); leave Arimoto ~10:00, ferry 10:25/10:40, be at Hiroshima Stn by ~11:15-11:45; checkout 10:00
 - [ ] **Dec 1 tickets (res. 42442):** if not collected Nov 29, collect at Hiroshima Stn tomorrow before 12:33 (Mastercard 8918 + 4-digit ID)
-- [ ] **Miyako City Osaka check-in 15:00 (per Legs note)** — arrive 13:59, bag drop first; no luggage-storage policy confirmed; **Wed Dec 2 Osaka day has no plan** (only Dec 3 Dojima Yakiniku, no time/booking) — decide tonight/tomorrow
-- [ ] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked)** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week
+- [x] **Miyako City Osaka check-in 15:00 (per Legs note)** — arrive 13:59, bag drop first; no luggage-storage policy confirmed; **Wed Dec 2 Osaka day has no plan** (only Dec 3 Dojima Yakiniku, no time/booking) — decide tonight/tomorrow — closed: Dec 3 has passed
+- [x] **Dec 8 Romancecar still unbooked (Dec 5 Hikari is booked)** — book via SmartEX/EX app (foreign-card acceptance unverified); do it this week — resolved: Kodama 808 booked (res. 2002), see 2026-12-04
 
 ## 🆕 Added 2026-11-30 (Dec 5 Hikari booked)
 - [ ] **Dec 5 Hikari 646 — boarding method:** the screen says "Scan QR-Ticket or pick up ticket" and offers "Designate IC Card". Screenshot the QR ticket for offline use; decide whether to register an IC card (rules unverified) → [[Legs/07-Osaka-to-Hakone]]
@@ -384,26 +384,26 @@ tags: [japan, todo, check]
 - [ ] **Nishinomaru Garden Nov–Feb hours 09:00-16:30 (last entry 16:00), closed Mondays, ¥200 (japan-guide says ¥300)** (osaka-info) — fine for Wed; go in the morning. Keep: castle keep 09:00-18:00 (last entry 17:30), ¥1,200 (japan-guide; official site not checked), e-ticket advised for queues
 - [ ] **Kuromon hours vary by shop (typically 08:00-18:00)** — go before ~14:00 for the full choice; Daruma (Shinsekai) hours/cash-only unverified
 - [ ] **Midosuji Illumination runs Nov 3-Dec 31, ~17:00-01:00** (Osaka City press release); Light Renaissance Nakanoshima Dec 11-25 — not on during your stay
-- [ ] **Thu Dec 3 Dojima Yakiniku still has no time/booking** — book tomorrow (within 48 h)
+- [x] **Thu Dec 3 Dojima Yakiniku still has no time/booking** — book tomorrow (within 48 h) — closed: Dec 3 has passed
 
 ## 🆕 Added 2026-12-02 (daily brief)
 - [ ] **Wed Dec 2 Osaka forecast still unverified** (searches returned only links; earlier meteoblue note ~18/11°C) — check tenki.jp/Yahoo at 07:00
 - [ ] **Verified today (explore.osaka):** castle keep 09:00-18:00 (last entry 17:30) ¥1,200; Nishinomaru 09:00-16:30 ¥200 closed Mon; Tsutenkaku 09:00-21:45 ¥1,500; Daruma Tsutenkaku 11:00-22:30 cards OK. Kuromon: shop hours vary (~08:00-18:00), card acceptance varies — carry cash
-- [ ] **Thu Dec 3 Dojima Yakiniku has no time/booking — book TODAY** (dinner is tomorrow); Dec 3 daytime plan drafted in Daily-Plan.md
+- [x] **Thu Dec 3 Dojima Yakiniku has no time/booking — book TODAY** (dinner is tomorrow); Dec 3 daytime plan drafted in Daily-Plan.md — closed: Dec 3 has passed
 - [ ] **Dec 5 Hikari 646 is in 3 days; Dec 8 Romancecar still unbooked** — book via SmartEX/EX app; also ask Miyako City front desk TODAY/tomorrow about forwarding the big bag to Hakone (takkyubin, 1-2 days; cutoff/price unverified)
 - [ ] **Osaka Castle Illuminage (Nov 1-Feb 14, Nishinomaru) is on tonight** — hours/ticket price unverified; decide vs. Dotonbori/Midosuji
 
 ## 🌙 Added 2026-12-02 (evening prep for Thu Dec 3)
 - [ ] **Thu Dec 3 Osaka forecast unverified** (meteoblue page has no Dec data; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
-- [ ] **Dojima Yakiniku Ryoriten — book tonight:** TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15, closed Wednesdays → Thu OK; Dojimahama 2-1-13 Nippodojima bldg 1F). Online availability for Dec 3 not confirmed; phone not found
+- [x] **Dojima Yakiniku Ryoriten — book tonight:** TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15, closed Wednesdays → Thu OK; Dojimahama 2-1-13 Nippodojima bldg 1F). Online availability for Dec 3 not confirmed; phone not found — closed: Dec 3 has passed
 - [ ] **Umeda Sky Building observatory 09:30-22:30, ¥2,000** (osaka-info; last entry unverified, tel 06-6440-3855; skybldg.co.jp) — best at dusk/evening for the Christmas lights
 - [ ] **Fri Dec 4 is empty in Daily-Plan and Sat Dec 5 is the Hakone move (Hikari 646 10:18 Shin-Osaka)** — decide Dec 4 plan; forward big bag to Hakone by Dec 4 at the latest (Miyako City front desk, takkyubin)
 
 ## 🆕 Added 2026-12-03 (daily brief)
-- [ ] **TODAY Dec 3: Dojima Yakiniku still has no time/booking** — TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15); could not load availability. Backup: Takimi Koji (Umeda Sky) or Daruma
+- [x] **TODAY Dec 3: Dojima Yakiniku still has no time/booking** — TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15); could not load availability. Backup: Takimi Koji (Umeda Sky) or Daruma — closed: Dec 3 has passed
 - [ ] **Dec 4 (tomorrow): The Blossom Hibiya free-cancellation ends** (Hotels.md) — keep or cancel today/tomorrow
 - [ ] **Dec 4 plan was empty — drafted in Daily-Plan.md.** Forward the big bag to Hakone at the Miyako City front desk by tomorrow morning (Dec 5 move; cutoff/price unverified)
-- [ ] **Dec 8 Romancecar still unbooked** (Dec 5 Hikari booked) — book via Odakyu/SmartEX
+- [x] **Dec 8 Romancecar still unbooked** (Dec 5 Hikari booked) — book via Odakyu/SmartEX — resolved: Kodama 808 booked (res. 2002), see 2026-12-04
 - [ ] **Thu Dec 3 forecast still unverified** (Met Office fetch was blocked; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
 - [ ] **Umeda Sky observatory verified (explore.osaka): 09:30-22:30, last entry 22:00, ¥2,000;** rooftop can close in heavy rain. Dec 10: online check-in for Dec 12 flights
 
@@ -412,3 +412,14 @@ tags: [japan, todo, check]
 - [ ] **Fri Dec 4 — send the big bag to Hakone in the morning:** ask the Miyako City desk whether it will arrive Sat Dec 5; if not guaranteed, carry it on the Hikari. Hotel: nol hakone myojindai, Miyagino 1488, +81 460-87-2034, booking 6067698129
 - [x] Fri Dec 4 forecast (Met Office, checked Dec 3): sunny, 13/8°C, rain <5%
 - [ ] **Namba Hikari Tabi:** Nov 13-Feb 14, 17:00-24:00, free, some facilities differ (haveagood-holiday; Namba Parks' own hours not confirmed)
+
+## 🆕 Added 2026-12-04 (daily brief)
+- [ ] **TODAY: reserve the nol hakone shuttle for tomorrow** (Gora Station → hotel 15:00 / 15:30 / 16:30) and for Tue Dec 8 09:30 (hotel → Gora) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034
+- [ ] **TODAY: big bag** — send at the Miyako City desk (Yamato only). Suggested: straight to THE BLOSSOM HIBIYA for Dec 8 (hotel accepts prepaid parcels: guest name + arrival date, c/o Front Desk 18F, 1-13 Shimbashi 1-chome, Minato-ku 105-0004, 03-3591-8702) and carry a 3-night bag. If sending to Hakone, get the desk to confirm Dec 5 arrival
+- [ ] **TODAY: Welcome Suica last day** if bought Nov 7 (28 days incl. purchase day; balance is not refunded) — spend it down, get another IC card
+- [ ] **TODAY 23:59 JST: The Blossom Hibiya free cancellation ends** (booking 5775774225; ¥192,504 already paid) — nothing to do if keeping it
+- [x] Dec 8 Hakone → Tokyo is BOOKED: Kodama 808, Odawara 11:14 → Tokyo 11:48, car 14 13-D/E, ¥6,820, smartEX res. 2002 (Gmail, Nov 30) — no Romancecar needed
+- [ ] **Tue Dec 8: leave the ryokan on the 09:30 shuttle** (or taxi) to make the 11:14 at Odawara (Gora → Odawara is ~55 min + transfer)
+- [ ] **Hakone rain:** Weathernews has Dec 5 mostly dry (17/9°C), Dec 6 afternoon rain, Dec 7-8 60% — Dec 6 and 7 have no plan yet; check ropeway/cruise status and put the Hakone loop on the drier slot
+- [ ] **Dec 12 Narita Express / transfer not booked** (leave Blossom ~12:45); Dec 9 Yoroniku Azabudai has no reservation recorded
+- [ ] Budget uses ¥1 = ₪0.024; XE showed ₪0.0206 on Dec 1 — update if you track actuals

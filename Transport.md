@@ -28,7 +28,7 @@ Back-links: [[Japan Trip|🗾 Itinerary]] · [[Hotels]] · [[Trip.base]]
 | 9 | Hiroshima → Itsukushima | 🚆 Train + ⛴️ ferry |
 | 10 | Itsukushima → Osaka | ⛴️ ferry + 🚆 Shinkansen |
 | 11 | Osaka → Hakone | 🚆 Shinkansen + Hakone Tozan |
-| 12 | Hakone → Tokyo (departure) | 🚆 Train / Romancecar |
+| 12 | Hakone → Tokyo (departure) | 🚆 Hakone Tozan + Shinkansen (Kodama 808, booked) |
 
 ---
 
