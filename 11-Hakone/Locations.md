@@ -18,6 +18,7 @@ tags: [japan, hakone, locations]
 - [ ] Hakone Ropeway + Tozan switchback railway ride
 - [ ] Pola Museum of Art / Hakone Venetian Glass Museum
 - [ ] Onsen soak at the ryokan (main event)
+- [ ] Hakone Gora Park — maples at peak (Nov 30 report), 9:30-16:30 in Dec, ¥650
 
 ## My Picks
 > [!note] Fill in your own choices here

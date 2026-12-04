@@ -15,6 +15,7 @@ tags: [japan, hakone, events]
 - [ ] Autumn foliage often lingers early Dec at lower Hakone elevations
 - [ ] Fuji visibility best on clear cold mornings — Owakudani/Lake Ashi
 - [ ] Some ropeway sections close for wind/volcanic activity — check status
+- [ ] Hakone Glass Forest 'Crystal in the Night' — Dec 5 & 12 open to 19:00 (last entry 18:30), ¥1,800, Sengokuhara, 0460-86-3111; crystal tree on until Jan 11
 
 ## My Picks
 > [!note] Fill in your own choices here

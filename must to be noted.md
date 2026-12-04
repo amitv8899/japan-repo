@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-11-11.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-05.
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -401,7 +401,7 @@ tags: [japan, todo, check]
 
 ## 🆕 Added 2026-12-03 (daily brief)
 - [x] **TODAY Dec 3: Dojima Yakiniku still has no time/booking** — TableCheck https://www.tablecheck.com/pt/shops/dojima-yakiniku/reserve (open 17:00-23:00, last entry 21:15); could not load availability. Backup: Takimi Koji (Umeda Sky) or Daruma — closed: Dec 3 has passed
-- [ ] **Dec 4 (tomorrow): The Blossom Hibiya free-cancellation ends** (Hotels.md) — keep or cancel today/tomorrow
+- [x] (deadline passed Dec 4) **Dec 4 (tomorrow): The Blossom Hibiya free-cancellation ends** (Hotels.md) — keep or cancel today/tomorrow
 - [ ] **Dec 4 plan was empty — drafted in Daily-Plan.md.** Forward the big bag to Hakone at the Miyako City front desk by tomorrow morning (Dec 5 move; cutoff/price unverified)
 - [x] **Dec 8 Romancecar still unbooked** (Dec 5 Hikari booked) — book via Odakyu/SmartEX — resolved: Kodama 808 booked (res. 2002), see 2026-12-04
 - [ ] **Thu Dec 3 forecast still unverified** (Met Office fetch was blocked; climatology ~13/5°C) — check tenki.jp/Yahoo at 07:00
@@ -417,7 +417,7 @@ tags: [japan, todo, check]
 - [ ] **TODAY: reserve the nol hakone shuttle for tomorrow** (Gora Station → hotel 15:00 / 15:30 / 16:30) and for Tue Dec 8 09:30 (hotel → Gora) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034
 - [ ] **TODAY: big bag** — send at the Miyako City desk (Yamato only). Suggested: straight to THE BLOSSOM HIBIYA for Dec 8 (hotel accepts prepaid parcels: guest name + arrival date, c/o Front Desk 18F, 1-13 Shimbashi 1-chome, Minato-ku 105-0004, 03-3591-8702) and carry a 3-night bag. If sending to Hakone, get the desk to confirm Dec 5 arrival
 - [ ] **TODAY: Welcome Suica last day** if bought Nov 7 (28 days incl. purchase day; balance is not refunded) — spend it down, get another IC card
-- [ ] **TODAY 23:59 JST: The Blossom Hibiya free cancellation ends** (booking 5775774225; ¥192,504 already paid) — nothing to do if keeping it
+- [x] (deadline passed Dec 4) **TODAY 23:59 JST: The Blossom Hibiya free cancellation ends** (booking 5775774225; ¥192,504 already paid) — nothing to do if keeping it
 - [x] Dec 8 Hakone → Tokyo is BOOKED: Kodama 808, Odawara 11:14 → Tokyo 11:48, car 14 13-D/E, ¥6,820, smartEX res. 2002 (Gmail, Nov 30) — no Romancecar needed
 - [ ] **Tue Dec 8: leave the ryokan on the 09:30 shuttle** (or taxi) to make the 11:14 at Odawara (Gora → Odawara is ~55 min + transfer)
 - [ ] **Hakone rain:** Weathernews has Dec 5 mostly dry (17/9°C), Dec 6 afternoon rain, Dec 7-8 60% — Dec 6 and 7 have no plan yet; check ropeway/cruise status and put the Hakone loop on the drier slot
@@ -428,3 +428,10 @@ tags: [japan, todo, check]
 - [ ] **Hakone Ropeway Sounzan ↔ Owakudani is suspended Dec 7-24** (replacement buses; hakonenavi.jp notice). Dec 6 is the last day it runs during your stay, but rain 80-100% is forecast (wind may stop it). Check the morning of Dec 6, or do the loop with the replacement bus
 - [ ] **TONIGHT: reserve the Gora → nol shuttle for Dec 5** (15:00 / 15:30 / 16:30; no booking deadline stated) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034; no confirmation found in a quick Gmail search
 - [x] Sat Dec 5 Hakone forecast (checked Dec 4 evening): tenki.jp 17/6°C, rain 40%; Weathernews 17/9°C, 20% (0% morning, 40% afternoon)
+
+## 🆕 Added 2026-12-05 (daily brief)
+- [ ] **TODAY: Gora → hotel shuttle (15:00 / 15:30 / 16:30)** — no confirmation seen in Gmail; book at https://nolhakone.rsvsys.jp/ or call +81-460-87-2034 (taxi from Gora is the fallback)
+- [ ] **TODAY: new IC card** if the Nov 7 Welcome Suica has expired (28 days ran to about Dec 4) — needed for subway and Hakone Tozan, or buy paper tickets
+- [ ] **TODAY at check-in:** ask dinner time (before any Glass Forest evening), big-bag forwarding to THE BLOSSOM HIBIYA for Dec 8 (send Dec 6, cutoff unverified), and where the big bag is if sent from Osaka
+- [ ] **Sun Dec 6 + Mon Dec 7 rain** (tenki.jp, issued Dec 4: 90% / 100%) — plans drafted in Daily-Plan.md; check ropeway/ship status at 08:50 Sunday
+- [ ] **By Mon Dec 7: reserve the Dec 8 09:30 shuttle** (hotel → Gora) for Kodama 808 at 11:14
