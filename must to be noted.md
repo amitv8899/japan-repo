@@ -423,3 +423,8 @@ tags: [japan, todo, check]
 - [ ] **Hakone rain:** Weathernews has Dec 5 mostly dry (17/9°C), Dec 6 afternoon rain, Dec 7-8 60% — Dec 6 and 7 have no plan yet; check ropeway/cruise status and put the Hakone loop on the drier slot
 - [ ] **Dec 12 Narita Express / transfer not booked** (leave Blossom ~12:45); Dec 9 Yoroniku Azabudai has no reservation recorded
 - [ ] Budget uses ¥1 = ₪0.024; XE showed ₪0.0206 on Dec 1 — update if you track actuals
+
+## 🌙 Added 2026-12-04 (evening prep for Sat Dec 5)
+- [ ] **Hakone Ropeway Sounzan ↔ Owakudani is suspended Dec 7-24** (replacement buses; hakonenavi.jp notice). Dec 6 is the last day it runs during your stay, but rain 80-100% is forecast (wind may stop it). Check the morning of Dec 6, or do the loop with the replacement bus
+- [ ] **TONIGHT: reserve the Gora → nol shuttle for Dec 5** (15:00 / 15:30 / 16:30; no booking deadline stated) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034; no confirmation found in a quick Gmail search
+- [x] Sat Dec 5 Hakone forecast (checked Dec 4 evening): tenki.jp 17/6°C, rain 40%; Weathernews 17/9°C, 20% (0% morning, 40% afternoon)
