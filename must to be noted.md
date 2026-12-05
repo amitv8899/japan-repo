@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-05.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-06.
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -414,24 +414,31 @@ tags: [japan, todo, check]
 - [ ] **Namba Hikari Tabi:** Nov 13-Feb 14, 17:00-24:00, free, some facilities differ (haveagood-holiday; Namba Parks' own hours not confirmed)
 
 ## 🆕 Added 2026-12-04 (daily brief)
-- [ ] **TODAY: reserve the nol hakone shuttle for tomorrow** (Gora Station → hotel 15:00 / 15:30 / 16:30) and for Tue Dec 8 09:30 (hotel → Gora) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034
+- [x] **TODAY: reserve the nol hakone shuttle for tomorrow** (Gora Station → hotel 15:00 / 15:30 / 16:30) and for Tue Dec 8 09:30 (hotel → Gora) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034 — closed 2026-12-06: date passed / carried into the Dec 6 items
 - [ ] **TODAY: big bag** — send at the Miyako City desk (Yamato only). Suggested: straight to THE BLOSSOM HIBIYA for Dec 8 (hotel accepts prepaid parcels: guest name + arrival date, c/o Front Desk 18F, 1-13 Shimbashi 1-chome, Minato-ku 105-0004, 03-3591-8702) and carry a 3-night bag. If sending to Hakone, get the desk to confirm Dec 5 arrival
 - [ ] **TODAY: Welcome Suica last day** if bought Nov 7 (28 days incl. purchase day; balance is not refunded) — spend it down, get another IC card
 - [x] (deadline passed Dec 4) **TODAY 23:59 JST: The Blossom Hibiya free cancellation ends** (booking 5775774225; ¥192,504 already paid) — nothing to do if keeping it
 - [x] Dec 8 Hakone → Tokyo is BOOKED: Kodama 808, Odawara 11:14 → Tokyo 11:48, car 14 13-D/E, ¥6,820, smartEX res. 2002 (Gmail, Nov 30) — no Romancecar needed
 - [ ] **Tue Dec 8: leave the ryokan on the 09:30 shuttle** (or taxi) to make the 11:14 at Odawara (Gora → Odawara is ~55 min + transfer)
-- [ ] **Hakone rain:** Weathernews has Dec 5 mostly dry (17/9°C), Dec 6 afternoon rain, Dec 7-8 60% — Dec 6 and 7 have no plan yet; check ropeway/cruise status and put the Hakone loop on the drier slot
+- [x] **Hakone rain:** Weathernews has Dec 5 mostly dry (17/9°C), Dec 6 afternoon rain, Dec 7-8 60% — Dec 6 and 7 have no plan yet; check ropeway/cruise status and put the Hakone loop on the drier slot — closed 2026-12-06: date passed / carried into the Dec 6 items
 - [ ] **Dec 12 Narita Express / transfer not booked** (leave Blossom ~12:45); Dec 9 Yoroniku Azabudai has no reservation recorded
 - [ ] Budget uses ¥1 = ₪0.024; XE showed ₪0.0206 on Dec 1 — update if you track actuals
 
 ## 🌙 Added 2026-12-04 (evening prep for Sat Dec 5)
 - [ ] **Hakone Ropeway Sounzan ↔ Owakudani is suspended Dec 7-24** (replacement buses; hakonenavi.jp notice). Dec 6 is the last day it runs during your stay, but rain 80-100% is forecast (wind may stop it). Check the morning of Dec 6, or do the loop with the replacement bus
-- [ ] **TONIGHT: reserve the Gora → nol shuttle for Dec 5** (15:00 / 15:30 / 16:30; no booking deadline stated) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034; no confirmation found in a quick Gmail search
+- [x] **TONIGHT: reserve the Gora → nol shuttle for Dec 5** (15:00 / 15:30 / 16:30; no booking deadline stated) — https://www.nolhotels.com/hakone-myojindai/en/access/ or +81-460-87-2034; no confirmation found in a quick Gmail search — closed 2026-12-06: date passed / carried into the Dec 6 items
 - [x] Sat Dec 5 Hakone forecast (checked Dec 4 evening): tenki.jp 17/6°C, rain 40%; Weathernews 17/9°C, 20% (0% morning, 40% afternoon)
 
 ## 🆕 Added 2026-12-05 (daily brief)
-- [ ] **TODAY: Gora → hotel shuttle (15:00 / 15:30 / 16:30)** — no confirmation seen in Gmail; book at https://nolhakone.rsvsys.jp/ or call +81-460-87-2034 (taxi from Gora is the fallback)
+- [x] **TODAY: Gora → hotel shuttle (15:00 / 15:30 / 16:30)** — no confirmation seen in Gmail; book at https://nolhakone.rsvsys.jp/ or call +81-460-87-2034 (taxi from Gora is the fallback) — closed 2026-12-06: date passed / carried into the Dec 6 items
 - [ ] **TODAY: new IC card** if the Nov 7 Welcome Suica has expired (28 days ran to about Dec 4) — needed for subway and Hakone Tozan, or buy paper tickets
 - [ ] **TODAY at check-in:** ask dinner time (before any Glass Forest evening), big-bag forwarding to THE BLOSSOM HIBIYA for Dec 8 (send Dec 6, cutoff unverified), and where the big bag is if sent from Osaka
 - [ ] **Sun Dec 6 + Mon Dec 7 rain** (tenki.jp, issued Dec 4: 90% / 100%) — plans drafted in Daily-Plan.md; check ropeway/ship status at 08:50 Sunday
 - [ ] **By Mon Dec 7: reserve the Dec 8 09:30 shuttle** (hotel → Gora) for Kodama 808 at 11:14
+
+## 🆕 Added 2026-12-06 (daily brief)
+- [ ] **TODAY: reserve the hotel → Gora shuttle (09:30)** if not done, and ask the front desk which shuttle times are right: hotel top page says Gora → hotel 14:30-16:30 and hotel → Gora 09:30-11:30; the vault had 15:00-16:30 and 09:30-11:00
+- [ ] **TODAY 08:50: check ropeway + ship status** (hakonenavi.jp/transportation) — today is the last day the Sounzan–Owakudani ropeway runs during your stay (replacement bus Dec 7-24)
+- [ ] **TODAY or by Mon Dec 7 morning: forward the big bag to THE BLOSSOM HIBIYA**, delivery date Dec 8 (guest name + arrival date, c/o Front Desk 18F, 1-13 Shimbashi 1-chome, Minato-ku 105-0004, 03-3591-8702); front-desk cutoff unverified
+- [ ] **Tonight: ask the hotel to confirm the Tue Dec 8 09:30 shuttle** for Kodama 808 (Odawara 11:14)
+- [ ] **Dec 8-12 Tokyo:** Yoroniku Azabudai (Dec 9) has no reservation recorded — book at https://www.tablecheck.com/en/shops/yoroniku-tokyo/reserve; Narita transfer for Dec 12 not booked
