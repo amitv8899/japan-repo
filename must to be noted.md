@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-06.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-07.
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -446,3 +446,10 @@ tags: [japan, todo, check]
 ## 🌙 Added 2026-12-06 (evening prep for Mon Dec 7)
 - [ ] **Mon Dec 7 Hakone forecast (AccuWeather, stored Dec 5):** 10/7°C, rain 91%, windy late; Tue Dec 8 15/4°C, 57%. Open-Air Museum open daily 9:00-17:00 (last entry 16:30), ¥2,000 at the door / ¥1,800 online; Pola 9:00-17:00 (last 16:30), ¥2,200, no December closure on Dec 7
 - [ ] **Mon Dec 7 morning is the last sensible moment** to send the big bag to THE BLOSSOM HIBIYA (delivery Dec 8) and to reserve the Dec 8 09:30 shuttle — ask the front desk at breakfast
+
+## 🆕 Added 2026-12-07 (daily brief)
+- [ ] **TODAY (morning): big bag to THE BLOSSOM HIBIYA (delivery Dec 8) + reserve the Dec 8 09:30 hotel→Gora shuttle** — last sensible moment; ask the front desk at breakfast (cutoff/price unverified). Tomorrow's train is Kodama 808, Odawara 11:14 (res. 2002)
+- [ ] **Mon Dec 7 forecast (weathernews, page of Dec 6 midday):** rain 80-90%, 15/13°C; Tue Dec 8 18/13°C, rain 60% (light early, dry afternoon). tenki.jp earlier said 14/12°C — check at 07:00
+- [ ] **Hakone Ropeway maintenance Dec 7-24 confirmed on hakonenavi.jp** (replacement buses on some sections; the Freepass status panel read "Service suspended"). Tozan train, cable car, ship status not stated — check hakonenavi.jp/transportation before any loop
+- [ ] **Open-Air Museum verified (hakone-oam.or.jp):** 9:00-17:00, 365 days, ¥2,000 door / ¥1,800 online. **Pola (polamuseum.or.jp):** 9:00-17:00, last entry 16:30, ¥2,200 (¥2,000 advance online); no December 7 closure listed. Gora Park winter hours/fee still unverified on the official page (vault: 9:30-16:30, ¥650)
+- [ ] **Dec 9 Yoroniku Azabudai not booked; Dec 12 Narita transfer not booked; Dec 10 ~17:35 online check-in for EY801** (opens 48h before)
