@@ -442,3 +442,7 @@ tags: [japan, todo, check]
 - [ ] **TODAY or by Mon Dec 7 morning: forward the big bag to THE BLOSSOM HIBIYA**, delivery date Dec 8 (guest name + arrival date, c/o Front Desk 18F, 1-13 Shimbashi 1-chome, Minato-ku 105-0004, 03-3591-8702); front-desk cutoff unverified
 - [ ] **Tonight: ask the hotel to confirm the Tue Dec 8 09:30 shuttle** for Kodama 808 (Odawara 11:14)
 - [ ] **Dec 8-12 Tokyo:** Yoroniku Azabudai (Dec 9) has no reservation recorded — book at https://www.tablecheck.com/en/shops/yoroniku-tokyo/reserve; Narita transfer for Dec 12 not booked
+
+## 🌙 Added 2026-12-06 (evening prep for Mon Dec 7)
+- [ ] **Mon Dec 7 Hakone forecast (AccuWeather, stored Dec 5):** 10/7°C, rain 91%, windy late; Tue Dec 8 15/4°C, 57%. Open-Air Museum open daily 9:00-17:00 (last entry 16:30), ¥2,000 at the door / ¥1,800 online; Pola 9:00-17:00 (last 16:30), ¥2,200, no December closure on Dec 7
+- [ ] **Mon Dec 7 morning is the last sensible moment** to send the big bag to THE BLOSSOM HIBIYA (delivery Dec 8) and to reserve the Dec 8 09:30 shuttle — ask the front desk at breakfast
