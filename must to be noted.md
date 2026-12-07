@@ -453,3 +453,8 @@ tags: [japan, todo, check]
 - [ ] **Hakone Ropeway maintenance Dec 7-24 confirmed on hakonenavi.jp** (replacement buses on some sections; the Freepass status panel read "Service suspended"). Tozan train, cable car, ship status not stated — check hakonenavi.jp/transportation before any loop
 - [ ] **Open-Air Museum verified (hakone-oam.or.jp):** 9:00-17:00, 365 days, ¥2,000 door / ¥1,800 online. **Pola (polamuseum.or.jp):** 9:00-17:00, last entry 16:30, ¥2,200 (¥2,000 advance online); no December 7 closure listed. Gora Park winter hours/fee still unverified on the official page (vault: 9:30-16:30, ¥650)
 - [ ] **Dec 9 Yoroniku Azabudai not booked; Dec 12 Narita transfer not booked; Dec 10 ~17:35 online check-in for EY801** (opens 48h before)
+- [ ] **Dec 8 arrival is early:** Tokyo 11:48, Blossom Hibiya check-in 15:00 — ask for a bag drop (+81 3-3591-8702) and plan lunch near Shinbashi/Ginza → [[Legs/08-Hakone-to-Tokyo]]
+
+## 🆕 Added 2026-12-07 (tax-free receipts)
+- [ ] **Tax-free refunds not received yet:** 11 receipts (¥265,801 paid, ~¥15,093 refund shown, KUOE ¥85,100 refund not shown). Global Blue shows "Customs Validation Needed" on 3 purchases — do the validation before you leave; check what J-Tax Refund and Smaregi need at departure → [[Tax-Free]]
+- [ ] **Allow extra time at Narita on Dec 12** for the tax-refund validation (airport by 14:35, leave the hotel ~12:45); steps and deadlines per app are unverified

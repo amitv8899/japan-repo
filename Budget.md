@@ -27,7 +27,7 @@ See [[Hotels]] for the full table. Fill costs in each folder note (never here).
 | Rental car (Tokyo→Kanazawa) | TBD | TBD | Base + one-way fee + tolls + fuel — see [[Transport]] |
 | Food (~¥6,000/day × 36) | ~216,000 | ~5,200 | Rough; adjust |
 | Activities / entry / illuminations | TBD | TBD | teamLab, Shibuya Sky, temples, USJ |
-| Shopping / souvenirs | TBD | TBD | |
+| Shopping / souvenirs | 265,801+ | ~5,476+ | Tax-free receipts only so far, 11 receipts at ₪0.0206 per ¥; refunds ~¥15,093 not yet received → [[Tax-Free]] |
 | eSIM / data | TBD | TBD | |
 | Travel insurance | TBD | TBD | |
 | **TOTAL** | **TBD** | **TBD** | |
