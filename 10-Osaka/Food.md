@@ -24,6 +24,8 @@ tags: [japan, osaka, food]
 - [ ] Wagyu Idaten — wagyu
 - [ ] Matcha d'or 587 — matcha
 - [ ] Tokito
+- [ ] Kushikatsu Daruma Tsutenkaku branch — Mon-Fri 11:00-22:30, Sat/Sun/hol 10:30-22:30, cards OK, Ebisuhigashi 1-6-8 (gurunavi)
+- [ ] Takimi Koji retro alley, Umeda Sky Building B1: Niitaka shabu-shabu/sukiyaki 11:30-14:00 & 17:00-22:00 (06-6440-5912); Katsudon Katsudon cash only 11:00-15:00 & 17:00-21:00 (06-6440-5933) — hours per gltjp, unverified
 
 ## My Picks
 > [!note] Fill in your own choices here

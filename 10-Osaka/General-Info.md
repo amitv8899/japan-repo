@@ -17,6 +17,8 @@ tags: [japan, osaka, general]
 - [ ] Subway Midosuji line is the spine; get ICOCA
 - [ ] Hommachi = business-district calm, 1 stop to Shinsaibashi/Namba nightlife
 - [x] Dec 5 gap night resolved — check out, travel to Hakone (nol hakone myojindai, Dec 5–8)
+- [ ] Hommachi hotel: ask front desk about takkyubin/luggage and check-in time (15:00 per Legs note, unverified)
+- [ ] Miyako City Osaka Hommachi: tel 06-6263-0385; 2 min from Sakaisuji-Hommachi Exit 7; front desk sends luggage via Yamato only (Rakuten Travel listing)
 
 ## My Picks
 > [!note] Fill in your own choices here
