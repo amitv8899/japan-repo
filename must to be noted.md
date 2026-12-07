@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-07.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-08.
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -463,4 +463,12 @@ tags: [japan, todo, check]
 - [ ] **Tue Dec 8 forecast (tenki.jp, stored Dec 7):** Hakone 21/12°C, rain 100% before 06:00 then 80% to noon (heavy, 2-6 mm/h before ~07:00), 40% afternoon. Tokyo 22/11°C, rain 80% morning, 20% 12-18, 80% evening — umbrella for the shuttle and for the Marunouchi walk after 18:00
 - [ ] **Dec 8 shuttle/train chain:** hakonenavi.jp showed Hakone Tozan Line "normal" (page undated; cable car/cruise ended, ropeway Sounzan-Owakudani suspended — not on your route). Recheck hakonenavi.jp/international/en/transportation/ at 07:30; if the 09:30 shuttle isn't confirmed, taxi to Hakone-Yumoto/Odawara still makes the 11:14 Kodama 808
 - [ ] **Rare Tendon Ginza (dinner Dec 8): hours, closing day and reservation need unverified** (autoreserve page failed to load) — check before heading out; backup in Ginza/Shimbashi
-- [ ] **Dec 9 teamLab Borderless is optional and has no ticket:** same-day tickets exist only if not sold out (teamlab.art FAQ) — check the ticket calendar at teamlab.art/e/borderless_azabudai tonight/tomorrow; Wed Dec 9 forecast cloudy, ~40% rain
+- [x] (closed 2026-12-08: you asked for no teamLab Borderless reminders) **Dec 9 teamLab Borderless is optional and has no ticket:** same-day tickets exist only if not sold out (teamlab.art FAQ) — check the ticket calendar at teamlab.art/e/borderless_azabudai tonight/tomorrow; Wed Dec 9 forecast cloudy, ~40% rain
+
+## 🆕 Added 2026-12-08 (daily brief)
+- [ ] **TODAY 09:30: shuttle → Gora → Hakone Tozan → Odawara for Kodama 808 at 11:14** (car 14, 13-D/E, res. 2002). Margin is small and rain is heavy this morning; if the shuttle or train is late, take a taxi (fare unverified)
+- [ ] **TODAY at the Blossom bag drop:** check that the forwarded big bag arrived (if you sent it)
+- [ ] **TODAY: book Yoroniku Azabudai for tomorrow** — https://www.tablecheck.com/en/shops/yoroniku-tokyo/reserve
+- [ ] **TODAY: reserve Rare Tendon Ginza if wanted** — TableCheck https://www.tablecheck.com/en/rare-ten-mitsuyoshi (6-3-15 Ginza, 03-6826-9475); hours and closing day still unverified
+- [ ] **Dec 10-11 rain forecast** (tenki.jp, Dec 7); Dec 12 mostly sunny — Skytree sunset (Dec 10) may have no view; check the morning of Dec 10
+- [ ] **Dec 12 Narita transfer:** N'EX Tokyo → Narita T1 ¥3,140 per person, seats can be reserved now (jreast.co.jp)

@@ -21,6 +21,7 @@ tags: [japan, tokyo, locations]
 - [ ] Ueno Park + Tokyo National Museum (closed Tue; book ahead) — Dec 10
 - [ ] Foliage peak ~Nov 30–early Dec: Shinjuku Gyoen (¥500), Meiji Jingu Gaien ginkgo avenue (Icho Namiki — short walk from Gaienmae Stn, Ginza Line, or Aoyama-itchome Stn), Rikugien
 - [ ] Tokyo DisneySea — optional full day, book ahead; would replace the Dec 10 Ueno day
+- [ ] Hamarikyu Gardens — 9:00-17:00 (last entry 16:30), ¥300; foliage at peak per Dec 3 report
 
 ## My Picks
 > [!note] Fill in your own choices here
