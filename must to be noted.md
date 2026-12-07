@@ -458,3 +458,9 @@ tags: [japan, todo, check]
 ## 🆕 Added 2026-12-07 (tax-free receipts)
 - [ ] **Tax-free refunds not received yet:** 11 receipts (¥265,801 paid, ~¥15,093 refund shown, KUOE ¥85,100 refund not shown). Global Blue shows "Customs Validation Needed" on 3 purchases — do the validation before you leave; check what J-Tax Refund and Smaregi need at departure → [[Tax-Free]]
 - [ ] **Allow extra time at Narita on Dec 12** for the tax-refund validation (airport by 14:35, leave the hotel ~12:45); steps and deadlines per app are unverified
+
+## 🌙 Added 2026-12-07 (evening prep for Tue Dec 8)
+- [ ] **Tue Dec 8 forecast (tenki.jp, stored Dec 7):** Hakone 21/12°C, rain 100% before 06:00 then 80% to noon (heavy, 2-6 mm/h before ~07:00), 40% afternoon. Tokyo 22/11°C, rain 80% morning, 20% 12-18, 80% evening — umbrella for the shuttle and for the Marunouchi walk after 18:00
+- [ ] **Dec 8 shuttle/train chain:** hakonenavi.jp showed Hakone Tozan Line "normal" (page undated; cable car/cruise ended, ropeway Sounzan-Owakudani suspended — not on your route). Recheck hakonenavi.jp/international/en/transportation/ at 07:30; if the 09:30 shuttle isn't confirmed, taxi to Hakone-Yumoto/Odawara still makes the 11:14 Kodama 808
+- [ ] **Rare Tendon Ginza (dinner Dec 8): hours, closing day and reservation need unverified** (autoreserve page failed to load) — check before heading out; backup in Ginza/Shimbashi
+- [ ] **Dec 9 teamLab Borderless is optional and has no ticket:** same-day tickets exist only if not sold out (teamlab.art FAQ) — check the ticket calendar at teamlab.art/e/borderless_azabudai tonight/tomorrow; Wed Dec 9 forecast cloudy, ~40% rain
