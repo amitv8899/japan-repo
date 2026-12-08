@@ -472,3 +472,7 @@ tags: [japan, todo, check]
 - [ ] **TODAY: reserve Rare Tendon Ginza if wanted** — TableCheck https://www.tablecheck.com/en/rare-ten-mitsuyoshi (6-3-15 Ginza, 03-6826-9475); hours and closing day still unverified
 - [ ] **Dec 10-11 rain forecast** (tenki.jp, Dec 7); Dec 12 mostly sunny — Skytree sunset (Dec 10) may have no view; check the morning of Dec 10
 - [ ] **Dec 12 Narita transfer:** N'EX Tokyo → Narita T1 ¥3,140 per person, seats can be reserved now (jreast.co.jp)
+
+## 🌙 Added 2026-12-08 (evening prep for Wed Dec 9)
+- [ ] **Wed Dec 9 forecast (weathernews, copy of Dec 8 10:50 JST):** Tokyo 14/10°C, rain from ~11:00, 50% morning / 90% afternoon. Thu Dec 10: 9/8°C, rain 90% all day — consider swapping Skytree sunset for something indoors (Dec 12 flight day can't take it)
+- [ ] **Yoroniku (tonight):** no confirmation found in Gmail. TableCheck cancellation fee is 100% within 24h of the reserved time, 50% within 48h — book only if sure (page copy of Oct 26)
