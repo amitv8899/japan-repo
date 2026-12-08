@@ -45,3 +45,5 @@ By app: J-Tax Refund 7 receipts, paid ¥116,920, refund ¥10,628 · Global Blue 
 - [ ] Smaregi: KUOE ¥85,100 is "Processing"; find the refund amount in the app
 - [ ] Complete the validation steps at Narita on Sat Dec 12 (leave the hotel ~12:45, airport by 14:35) and keep the receipts and passport handy
 - [ ] Check which apps pay by card or by cash, and the deadline for each (not verified)
+- [ ] At Narita T1 (4F): scan passport at the tax-free kiosk BEFORE bag drop; a bag already checked in cannot be confirmed (mlit.go.jp)
+- [ ] Keep every item of each receipt: one missing item loses the refund for that whole receipt; confirmation needed within 90 days of purchase

@@ -18,6 +18,8 @@ tags: [japan, tokyo, general]
 - [ ] Weigh/repack bags; ship overflow via takuhaibin or airport luggage service
 - [ ] Spend remaining IC-card balance or keep the card for next trip
 - [ ] Online check-in opens 48h out (Dec 10, ~17:35); no seats assigned yet — choose them then
+- [ ] N'EX Tokyo → Narita, Saturday: 12:03 / 12:33 / 13:03 / 13:33 (ekitan); aim for 12:33 on Dec 12
+- [ ] Airport takkyubin to Narita: send 2 days before (Thu Dec 10), ~¥1,800-3,500 per bag; front-desk cutoff unverified
 
 ## My Picks
 > [!note] Fill in your own choices here

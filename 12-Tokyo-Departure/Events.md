@@ -21,6 +21,10 @@ tags: [japan, tokyo, events]
 - [ ] Tokyo Christmas Market, Shiba Park — Dec 4-25, 11:00-22:00 (last entry 21:00), ¥1,000 weekdays, Onarimon Stn A6
 - [ ] HIBIYA Magic Time Illumination — to Dec 25/Feb 28, 16:00-23:00, free; Hibiya Park pond lights to Dec 20, 17:00-22:00
 - [ ] Tokyo Midtown Hibiya free concerts — Dec 9 16:00 + 18:00 (string quartet, atrium), Dec 11 19:30 (choir, B1)
+- [ ] Azabudai Hills Christmas Market — Nov 21-Dec 25, 11:00-21:00, free entry, Kamiyacho Stn
+- [ ] Tokyo Midtown (Roppongi) lights — Nov 26-Dec 25, 17:00-23:00, free; ice rink 11:00-21:00, ¥2,000 + ¥500 skates (¥2,300 from Dec 12)
+- [ ] Tokyo Tower Christmas Market — Nov 13-Dec 25, free entry; hours unverified
+- [ ] TOKYO ILLUMILIA — Yaesu / Sakura-dori lights, to Feb 14, free; hours unverified
 
 ## My Picks
 > [!note] Fill in your own choices here

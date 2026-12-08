@@ -12,10 +12,10 @@ Back-links: [[Japan Trip|🗾 Main Itinerary]] · [[Hotels]] · [[Budget]]
 | Leg | Airline | Flight | Route | Departure | Arrival | Duration | Aircraft | Class |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Etihad | EY801 | Tokyo Narita (Terminal 1) → Abu Dhabi (Terminal A) | Dec 12, 17:35 | Dec 13, 00:50 | 12h 15m | Airbus A380-800 | Economy |
-| — | — | — | Connection in Abu Dhabi | — | — | 2h 35m | — | — |
-| 2 | Etihad | EY595 | Abu Dhabi (Terminal A) → Tel Aviv (Terminal 3) | Dec 13, 03:25 | Dec 13, 05:25 | 4h 00m | Airbus A321LR | Economy |
+| — | — | — | Connection in Abu Dhabi | — | — | 3h 05m | — | — |
+| 2 | Etihad | EY595 | Abu Dhabi (Terminal A) → Tel Aviv (Terminal 3) | Dec 13, 03:55 | Dec 13, 05:55 | 4h 00m | Airbus A321LR | Economy |
 
-Total journey 18h 50m. Seats are not assigned yet. Times are from Etihad's flight-change notice of Nov 19 (ref 7KL96T).
+Total journey 19h 20m. Seats are not assigned yet. Times are from Etihad's flight-change email of Dec 8 (ref 7KL96T): EY801 stays 17:35 → 00:50, EY595 moved from 03:25 → 05:25 to **03:55 → 05:55**.
 
 **Getting to Narita (estimate):** be at **Terminal 1** by **14:35** (3h before 17:35). From THE BLOSSOM HIBIYA in Shinbashi, count 75–90 min by Narita Express from Tokyo Station, so leave the hotel around **12:45**.
 

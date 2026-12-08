@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-08.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-09.
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -74,7 +74,7 @@ tags: [japan, todo, check]
 - [ ] **Toyota Shinjuku call still open** (shop open until 20:00, call before then) — rainy Sunday, confirm winter tires/ETC and whether pickup earlier than 14:00 is possible
 
 ## ✈️ Flights
-- [ ] **Return flights Dec 12 (EY801 17:35 from Narita Terminal 1 → EY595 → Tel Aviv Dec 13 05:25)** — Etihad changed the times on Nov 19; no seats assigned; online check-in opens ~Dec 10 17:35; leave the hotel ~12:45 (airport by 14:35); the emails show no price for the Nov 14 change, so check the card statement for a fare difference ([[Flights]])
+- [ ] **Return flights Dec 12 (EY801 17:35 from Narita Terminal 1 → EY595 03:55 → Tel Aviv Dec 13 05:55)** — Etihad changed the times on Nov 19 and again on Dec 8; no seats assigned; online check-in opens ~Dec 10 17:35; leave the hotel ~12:45 (airport by 14:35); the emails show no price for the Nov 14 change, so check the card statement for a fare difference ([[Flights]])
 
 ## 🚆 Transport
 - [x] **Nikko train Nov 13 (Spacia Nikko 1, 09:34)** — collect the ticket at a ticket counter/reserved-seat machine before departure (not at Tokyo/Shinagawa JR Central machines); free cancel until **21:00 JST Nov 12**; no confirmation ref saved — see [[Legs/01-Tokyo-to-Nikko]]
@@ -466,13 +466,21 @@ tags: [japan, todo, check]
 - [x] (closed 2026-12-08: you asked for no teamLab Borderless reminders) **Dec 9 teamLab Borderless is optional and has no ticket:** same-day tickets exist only if not sold out (teamlab.art FAQ) — check the ticket calendar at teamlab.art/e/borderless_azabudai tonight/tomorrow; Wed Dec 9 forecast cloudy, ~40% rain
 
 ## 🆕 Added 2026-12-08 (daily brief)
-- [ ] **TODAY 09:30: shuttle → Gora → Hakone Tozan → Odawara for Kodama 808 at 11:14** (car 14, 13-D/E, res. 2002). Margin is small and rain is heavy this morning; if the shuttle or train is late, take a taxi (fare unverified)
-- [ ] **TODAY at the Blossom bag drop:** check that the forwarded big bag arrived (if you sent it)
-- [ ] **TODAY: book Yoroniku Azabudai for tomorrow** — https://www.tablecheck.com/en/shops/yoroniku-tokyo/reserve
-- [ ] **TODAY: reserve Rare Tendon Ginza if wanted** — TableCheck https://www.tablecheck.com/en/rare-ten-mitsuyoshi (6-3-15 Ginza, 03-6826-9475); hours and closing day still unverified
+- [x] (closed 2026-12-09: date passed, outcome not verified) **TODAY 09:30: shuttle → Gora → Hakone Tozan → Odawara for Kodama 808 at 11:14** (car 14, 13-D/E, res. 2002). Margin is small and rain is heavy this morning; if the shuttle or train is late, take a taxi (fare unverified)
+- [x] (closed 2026-12-09: date passed, outcome not verified) **TODAY at the Blossom bag drop:** check that the forwarded big bag arrived (if you sent it)
+- [x] (closed 2026-12-09: date passed, outcome not verified) **TODAY: book Yoroniku Azabudai for tomorrow** — https://www.tablecheck.com/en/shops/yoroniku-tokyo/reserve
+- [x] (closed 2026-12-09: date passed, outcome not verified) **TODAY: reserve Rare Tendon Ginza if wanted** — TableCheck https://www.tablecheck.com/en/rare-ten-mitsuyoshi (6-3-15 Ginza, 03-6826-9475); hours and closing day still unverified
 - [ ] **Dec 10-11 rain forecast** (tenki.jp, Dec 7); Dec 12 mostly sunny — Skytree sunset (Dec 10) may have no view; check the morning of Dec 10
 - [ ] **Dec 12 Narita transfer:** N'EX Tokyo → Narita T1 ¥3,140 per person, seats can be reserved now (jreast.co.jp)
 
 ## 🌙 Added 2026-12-08 (evening prep for Wed Dec 9)
 - [ ] **Wed Dec 9 forecast (weathernews, copy of Dec 8 10:50 JST):** Tokyo 14/10°C, rain from ~11:00, 50% morning / 90% afternoon. Thu Dec 10: 9/8°C, rain 90% all day — consider swapping Skytree sunset for something indoors (Dec 12 flight day can't take it)
 - [ ] **Yoroniku (tonight):** no confirmation found in Gmail. TableCheck cancellation fee is 100% within 24h of the reserved time, 50% within 48h — book only if sure (page copy of Oct 26)
+
+## 🆕 Added 2026-12-09 (daily brief)
+- [ ] **Etihad changed the flight again (email Dec 8):** EY595 Abu Dhabi → Tel Aviv is now **03:55 → 05:55** Dec 13 (was 03:25 → 05:25); EY801 stays 17:35 from Narita T1. Tell whoever is meeting you; vault updated → [[Flights]]
+- [ ] **Dec 12 tax refund order:** kiosk at Narita T1 4F BEFORE bag drop, goods available for inspection, all items of a receipt present → [[Tax-Free]]
+- [ ] **Dec 12 leave earlier than 12:45:** Saturday N'EX from Tokyo Stn is 12:33 / 13:03 / 13:33; aim for 12:33 (leave Blossom ~11:45) so there is time for the tax kiosk. No seat booking on record (¥3,140 pp)
+- [ ] **By Thu Dec 10 morning (only if wanted):** send a big bag to Narita by takkyubin (2 days before; front-desk cutoff unverified)
+- [ ] **TODAY: Yoroniku Azabudai** — no booking found; call 03-5549-4629 or TableCheck. Courses ¥13,300 / ¥14,900 + 10%, 100% fee if cancelled within 24h, no debit cards
+- [ ] **Thu Dec 10 rain all day (yr.no)** — Skytree view unlikely; check the sky before buying a ticket
