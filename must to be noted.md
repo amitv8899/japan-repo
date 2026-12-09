@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-09.
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-09 (evening prep).
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -484,3 +484,8 @@ tags: [japan, todo, check]
 - [ ] **By Thu Dec 10 morning (only if wanted):** send a big bag to Narita by takkyubin (2 days before; front-desk cutoff unverified)
 - [ ] **TODAY: Yoroniku Azabudai** — no booking found; call 03-5549-4629 or TableCheck. Courses ¥13,300 / ¥14,900 + 10%, 100% fee if cancelled within 24h, no debit cards
 - [ ] **Thu Dec 10 rain all day (yr.no)** — Skytree view unlikely; check the sky before buying a ticket
+
+## 🌙 Added 2026-12-09 (evening prep for Thu Dec 10)
+- [ ] **Etihad online check-in timing conflict:** vault says it opens 48h out (Dec 10 ~17:35), but etihad.com's check-in page (en-pk locale) says it opens **30h before departure = Fri Dec 11 ~11:35 JST**. Don't count on checking in tomorrow evening; try tomorrow 17:35 and again Fri late morning via etihad.com Manage booking (ref 7KL96T), then pick seats
+- [ ] **Thu Dec 10 forecast (meteoblue, 1 source):** overcast, rain ~5-10 mm, 11/8°C, 0 h sun, wind ~16 km/h; Fri Dec 11 mostly cloudy 14/8°C, 2-5 mm. Skytree view unlikely; Skytree hours/ticket not verified (search returned only links)
+- [ ] **Narita bag by takkyubin (if wanted):** send from the Blossom front desk tomorrow morning (Thu Dec 10) for Sat arrival; cutoff/price unverified
