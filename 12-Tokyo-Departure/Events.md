@@ -25,6 +25,8 @@ tags: [japan, tokyo, events]
 - [ ] Tokyo Midtown (Roppongi) lights — Nov 26-Dec 25, 17:00-23:00, free; ice rink 11:00-21:00, ¥2,000 + ¥500 skates (¥2,300 from Dec 12)
 - [ ] Tokyo Tower Christmas Market — Nov 13-Dec 25, free entry; hours unverified
 - [ ] TOKYO ILLUMILIA — Yaesu / Sakura-dori lights, to Feb 14, free; hours unverified
+- [ ] Tokyo Comic Con Dec 11-13, ¥500, Makuhari Messe (Chiba, ~40 min from Tokyo Stn) — only if into comics; hours unverified
+- [ ] Setagaya Boroichi Dec 15-16 — after your flight, skip
 
 ## My Picks
 > [!note] Fill in your own choices here
