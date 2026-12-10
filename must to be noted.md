@@ -6,7 +6,7 @@ tags: [japan, todo, check]
 # ⚠️ Must be noted — things to check
 
 > [!warning] Claude must tell you what's open here at the start of every chat.
-> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-10 (daily brief).
+> Tick `[x]` when done; delete a line once it no longer matters. Last updated: 2026-12-11 (daily brief).
 
 ## 🔥 Do first — ranked (added 2026-11-08 evening)
 **Tonight / Mon Nov 9 morning (before shopping):**
@@ -501,3 +501,10 @@ tags: [japan, todo, check]
 - [ ] **Etihad online check-in (ref 7KL96T):** if it didn't open tonight, retry Fri ~11:35 JST (30h rule); pick seats
 - [ ] **Fri Dec 11 forecast (meteoblue, Dec 9 copy; fresh search returned stale data):** mostly cloudy 14/8°C, 2-5 mm — re-check tenki.jp in the morning
 - [ ] **Tsukiji Outer Market:** couldn't confirm Dec 11 status (wholesale calendar unreadable); outer shops set own days and many close early afternoon — go early
+
+## 🆕 Added 2026-12-11 (daily brief)
+- [ ] **TODAY ~11:35 JST: Etihad online check-in** (ref 7KL96T, 30h rule) + seats — retry if not open at 17:35 yesterday
+- [ ] **Meguro River lights are NOT in Nakameguro:** Minna no Illumination (Dec 4-Jan 31, 17:00-22:00, free) is the Osaki-Gotanda stretch (Shinagawa side). Plan says "Nakameguro/Meguro River lights" — decide whether to go to Gotanda (JR Yamanote from Shimbashi ~15 min) or use Marunouchi/Midtown lights instead (metropolisjapan.com)
+- [ ] **Narita tax refund (Sat Dec 12):** customs kiosk T1 **4F** (Airport Mall) BEFORE bag drop, cash refund counter 4F 6:00-24:00; after security Cash Japan 3F handles Global Blue + J-Tax Refund (Smaregi/KUOE unconfirmed). Tonight: put every tax-free item + receipts + passports in the carry-on pile (livejapan.com)
+- [ ] **Tonight:** decide N'EX seat for Sat (12:33 target, ¥3,140 pp; none booked) and set an alarm; leave Blossom ~11:45
+- [ ] Fri Dec 11 weather: no fresh forecast reachable this morning (last: cloudy 14/8°C, 2-5 mm, meteoblue Dec 9) — check tenki.jp before leaving

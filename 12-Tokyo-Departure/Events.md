@@ -27,6 +27,11 @@ tags: [japan, tokyo, events]
 - [ ] TOKYO ILLUMILIA — Yaesu / Sakura-dori lights, to Feb 14, free; hours unverified
 - [ ] Tokyo Comic Con Dec 11-13, ¥500, Makuhari Messe (Chiba, ~40 min from Tokyo Stn) — only if into comics; hours unverified
 - [ ] Setagaya Boroichi Dec 15-16 — after your flight, skip
+- [ ] Meguro River Minna no Illumination — Dec 4-Jan 31, 17:00-22:00, free, Osaki-Gotanda riverbank (Shinagawa side, not Nakameguro; metropolisjapan.com)
+- [ ] White KITTE tree light show, Marunouchi — about every 30 min ~12:10-21:53 (enjoytokyo, hours unverified officially)
+- [ ] Ueno Tokyo Christmas Advent — Ueno Park, 12:00-23:00 (Shinobazu pond area to 22:00), free
+- [ ] Yoyogi Forest of Lights — Yoyogi Park, 17:30-22:00 (last entry 21:00), fee not listed
+- [ ] Tokyo Snow Dome City winter illumination — Tokyo Dome City, 17:00-24:00, free
 
 ## My Picks
 > [!note] Fill in your own choices here

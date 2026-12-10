@@ -23,6 +23,7 @@ tags: [japan, tokyo, locations]
 - [ ] Tokyo DisneySea — optional full day, book ahead; would replace the Dec 10 Ueno day
 - [ ] Hamarikyu Gardens — 9:00-17:00 (last entry 16:30), ¥300; foliage at peak per Dec 3 report
 - [ ] Akihabara hours (Dec 10 brief): Yodobashi Akiba 09:30-22:00 (tax-free counter), Radio Kaikan 10:00-20:00, Super Potato 11:00-20:00, Animate 11:00-21:00 weekdays; Mandarake Complex hours unverified; Yanaka Ginza shops ~10:00-18:00, many closed Mon-Wed (irregular)
+- [ ] Kokyo Gaien National Garden (outer Imperial Palace grounds) — open-air alternative while East Gardens are closed Fridays; hours unverified (Service Center 03-3231-5509)
 
 ## My Picks
 > [!note] Fill in your own choices here
