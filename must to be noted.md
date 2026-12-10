@@ -495,3 +495,9 @@ tags: [japan, todo, check]
 - [ ] **TODAY ~17:35 / Fri Dec 11 ~11:35:** try Etihad online check-in (ref 7KL96T) at both times (48h vs 30h rule unresolved); choose seats
 - [ ] **Fri Dec 11 evening (optional):** free choir concert, Tokyo Midtown Hibiya B1, 19:30 (from Events.md; not re-verified)
 - [ ] **Fri Dec 11 night:** pack, set aside tax-free items for the Narita kiosk (T1 4F) before bag drop; decide N'EX seat (12:33, ¥3,140 pp, none booked)
+
+## 🌙 Added 2026-12-10 (evening prep for Fri Dec 11)
+- [ ] **Imperial Palace East Gardens are CLOSED Fri Dec 11** (closed Mondays and Fridays; Dec hours 9:00-16:00, last entry 15:30; kikuyou.or.jp, stored copy) — the Fri plan (Tokyo Stn/Marunouchi/Palace East Gardens) needs a swap: walk the outer Palace grounds/Kokyo Gaien + Marunouchi instead, or do Ginza first
+- [ ] **Etihad online check-in (ref 7KL96T):** if it didn't open tonight, retry Fri ~11:35 JST (30h rule); pick seats
+- [ ] **Fri Dec 11 forecast (meteoblue, Dec 9 copy; fresh search returned stale data):** mostly cloudy 14/8°C, 2-5 mm — re-check tenki.jp in the morning
+- [ ] **Tsukiji Outer Market:** couldn't confirm Dec 11 status (wholesale calendar unreadable); outer shops set own days and many close early afternoon — go early
