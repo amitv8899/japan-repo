@@ -508,3 +508,8 @@ tags: [japan, todo, check]
 - [ ] **Narita tax refund (Sat Dec 12):** customs kiosk T1 **4F** (Airport Mall) BEFORE bag drop, cash refund counter 4F 6:00-24:00; after security Cash Japan 3F handles Global Blue + J-Tax Refund (Smaregi/KUOE unconfirmed). Tonight: put every tax-free item + receipts + passports in the carry-on pile (livejapan.com)
 - [ ] **Tonight:** decide N'EX seat for Sat (12:33 target, ¥3,140 pp; none booked) and set an alarm; leave Blossom ~11:45
 - [ ] Fri Dec 11 weather: no fresh forecast reachable this morning (last: cloudy 14/8°C, 2-5 mm, meteoblue Dec 9) — check tenki.jp before leaving
+
+## 🌙 Added 2026-12-11 (evening prep for Sat Dec 12)
+- [ ] **Sat Dec 12 forecast not retrievable tonight** (searches returned only links) — check tenki.jp Chiyoda/Minato before leaving; last known: mostly sunny (Dec 8)
+- [ ] **Sat morning:** confirm EY801 time on etihad.com / flight tracker (times changed twice) and that Etihad check-in/seats are done (ref 7KL96T) — I could not verify tonight whether check-in was completed
+- [ ] **Sat Dec 12:** N'EX still not booked (target 12:33 from Tokyo Stn, ¥3,140 pp); unreserved/Skyliner alternatives exist if full. Tax kiosk T1 4F BEFORE bag drop; Etihad bag drop at T1
