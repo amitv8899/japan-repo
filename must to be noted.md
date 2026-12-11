@@ -513,3 +513,9 @@ tags: [japan, todo, check]
 - [ ] **Sat Dec 12 forecast not retrievable tonight** (searches returned only links) — check tenki.jp Chiyoda/Minato before leaving; last known: mostly sunny (Dec 8)
 - [ ] **Sat morning:** confirm EY801 time on etihad.com / flight tracker (times changed twice) and that Etihad check-in/seats are done (ref 7KL96T) — I could not verify tonight whether check-in was completed
 - [ ] **Sat Dec 12:** N'EX still not booked (target 12:33 from Tokyo Stn, ¥3,140 pp); unreserved/Skyliner alternatives exist if full. Tax kiosk T1 4F BEFORE bag drop; Etihad bag drop at T1
+
+## 🆕 Added 2026-12-12 (daily brief — last day)
+- [ ] **Sat Dec 12 weather still unverified** (searches returned only links) — check tenki.jp before leaving
+- [ ] **N'EX for 12:33 still not booked**; buy at Tokyo Stn JR counter/machine on arrival; fallback = later N'EX (13:03/13:33) or Sobu Rapid — leave by 11:45
+- [ ] **Tax kiosk T1 4F before bag drop; Cash Japan 3F after security** — Smaregi/KUOE ¥85,100 refund path unconfirmed
+- [ ] **Tell whoever meets you:** EY595 lands Tel Aviv 05:55 Sun Dec 13
