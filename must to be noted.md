@@ -456,7 +456,7 @@ tags: [japan, todo, check]
 - [ ] **Dec 8 arrival is early:** Tokyo 11:48, Blossom Hibiya check-in 15:00 — ask for a bag drop (+81 3-3591-8702) and plan lunch near Shinbashi/Ginza → [[Legs/08-Hakone-to-Tokyo]]
 
 ## 🆕 Added 2026-12-07 (tax-free receipts)
-- [ ] **Tax-free refunds not received yet:** 11 receipts (¥265,801 paid, ~¥15,093 refund shown, KUOE ¥85,100 refund not shown). Global Blue shows "Customs Validation Needed" on 3 purchases — do the validation before you leave; check what J-Tax Refund and Smaregi need at departure → [[Tax-Free]]
+- [ ] **Tax-free refunds not received yet:** 13 receipts (¥308,782 paid; estimated refund ~¥24-28k, about ₪490-580, after fees; KUOE ¥85,100 refund not shown; J-Tax Refund header ¥19,836 vs ¥14,535 listed). Global Blue shows "Customs Validation Needed" on 3 purchases — do the validation before you leave; check what J-Tax Refund and Smaregi need at departure → [[Tax-Free]]
 - [ ] **Allow extra time at Narita on Dec 12** for the tax-refund validation (airport by 14:35, leave the hotel ~12:45); steps and deadlines per app are unverified
 
 ## 🌙 Added 2026-12-07 (evening prep for Tue Dec 8)
